@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0008,How Long Do Animals Live?（动物的寿命有多长？）,1939,,逐项原始值待核验,见原图图例,未逐个核验,不估算,https://isotyperevisited.org/2012/08/health-knowledge-and-modern-man.php
