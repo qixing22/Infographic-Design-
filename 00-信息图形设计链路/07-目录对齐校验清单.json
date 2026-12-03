@@ -1,0 +1,3769 @@
+{
+  "reference_repository": "fengbaifan/Infographic-Style-Repository",
+  "reference_commit": "013bf1dfa7b057f674afe559116db695df2c7d24",
+  "target_base_commit": "3ef9d10164ea35ffd7bdc974adb20aa115385d49",
+  "standard_directories": [
+    "00-信息图形设计链路",
+    "01-信息图形数据逻辑",
+    "02-信息图形类型案例",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts",
+    "02-信息图形类型案例/02-文本列表型-Informational-List",
+    "02-信息图形类型案例/03-时间轴型-Timeline",
+    "02-信息图形类型案例/04-示意图型-How-to",
+    "02-信息图形类型案例/05-流程图型-Process",
+    "02-信息图形类型案例/06-比较型-Comparison",
+    "02-信息图形类型案例/07-地标型-Location",
+    "02-信息图形类型案例/08-图片式-Photo-graphic",
+    "02-信息图形类型案例/09-层级表现型-Hierarchical",
+    "02-信息图形类型案例/10-单一图表型-Single-Chart",
+    "02-信息图形类型案例/11-文字可视化-Visualized-Text",
+    "02-信息图形类型案例/12-解剖型-Anatomical",
+    "02-信息图形类型案例/13-视觉简历-Visual-Resume",
+    "02-信息图形类型案例/14-手稿型-Hand-drawn",
+    "02-信息图形类型案例/15-编年编目复合型-Hybrid",
+    "02-信息图形类型案例/16-三维型-3D",
+    "02-信息图形类型案例/17-词云信息图-Word-Cloud",
+    "03-ISOTYPE信息图",
+    "03-ISOTYPE信息图/03-案例库",
+    "04-统计图形分析",
+    "05-Gestalt视觉组织原则",
+    "05-Gestalt视觉组织原则/01-规则库",
+    "05-Gestalt视觉组织原则/02-案例库",
+    "06-通用视觉风格克隆系统",
+    "06-通用视觉风格克隆系统/03-风格库",
+    "07-信息轮盘测定",
+    "08-视觉编码与设计系统",
+    "09-视觉叙事与隐喻架构",
+    "99-信息图形设计项目"
+  ],
+  "original_files": [
+    {
+      "path": "00-信息图形设计链路/README.md",
+      "mode": "100644",
+      "sha": "a2be857664bae2e5cfb2c35d30729b7c3a644b59"
+    },
+    {
+      "path": "01-信息图形数据逻辑/01-编年型信息图形概念定义.md",
+      "mode": "100644",
+      "sha": "8f21b54f97074c143902a116adb75e0dbdd5afa2"
+    },
+    {
+      "path": "01-信息图形数据逻辑/02-层级型信息图形概念定义.md",
+      "mode": "100644",
+      "sha": "8d713e5ad3d7f68dce562080e28e056414bb3245"
+    },
+    {
+      "path": "01-信息图形数据逻辑/03-编目型信息图形概念定义.md",
+      "mode": "100644",
+      "sha": "eafbd93db884d7feef12ddf232be20d3bb6ca6b6"
+    },
+    {
+      "path": "01-信息图形数据逻辑/04-字母表型信息图形概念定义.md",
+      "mode": "100644",
+      "sha": "a89a01e0f534b262414591a2f42c6d60e2e1532b"
+    },
+    {
+      "path": "01-信息图形数据逻辑/05-地理图形信息图形概念定义.md",
+      "mode": "100644",
+      "sha": "be8a27dbf9e876f49e864e25ea9708fdd63939d3"
+    },
+    {
+      "path": "01-信息图形数据逻辑/06-数据拆解与关系提取.md",
+      "mode": "100644",
+      "sha": "6872748dcff678b8db14c6cb1be4b4e2e4b2e62a"
+    },
+    {
+      "path": "01-信息图形数据逻辑/README.md",
+      "mode": "100644",
+      "sha": "f47b56beae14e5f3db80152eee04e4ff0058192e"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/00-标签说明.md",
+      "mode": "100644",
+      "sha": "71ea2c723276364f39bc784bba2a3eb44ca46684"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/README.md",
+      "mode": "100644",
+      "sha": "3f36a50ccc940914424b8de8089ade2936fc6fcf"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对/1.4.jpg",
+      "mode": "100644",
+      "sha": "4b1a99ece279986643e4590fa28a8d70ed102c4a"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对/README.md",
+      "mode": "100644",
+      "sha": "cd55c9d24591b66605508262f19be8912fc248f7"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对/分析.md",
+      "mode": "100644",
+      "sha": "06d63560e4b5e8f96116d2344d7fd0c98ee3bb94"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对/基础数据.csv",
+      "mode": "100644",
+      "sha": "7af97b510192c9a410f5da4d2c3803fe3502e302"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-14-综合统计图表仪表盘/1.18.jpg",
+      "mode": "100644",
+      "sha": "36e0e786bd7cb8dcc6d520e9ed7b0234ffdaa12a"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-14-综合统计图表仪表盘/README.md",
+      "mode": "100644",
+      "sha": "18b840cb31e6ae28947f65ae335f48a9c560e710"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-14-综合统计图表仪表盘/分析.md",
+      "mode": "100644",
+      "sha": "cf16215003c37cf446af0345e4bd2604769b8d73"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-14-综合统计图表仪表盘/基础数据.csv",
+      "mode": "100644",
+      "sha": "5c85881e3e69da5eba7ac9ba6ea2aca266134552"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-18-咖啡知识图鉴/1.24.jpg",
+      "mode": "100644",
+      "sha": "86b9a9bb7a150f41b70261ce35f373930428f0f2"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-18-咖啡知识图鉴/README.md",
+      "mode": "100644",
+      "sha": "9b6ae2879de03eae6d95367b90dcc26b0bd9e844"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-18-咖啡知识图鉴/分析.md",
+      "mode": "100644",
+      "sha": "6c7a25d841686415c7743ffd175290d5a8908dcf"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-18-咖啡知识图鉴/基础数据.csv",
+      "mode": "100644",
+      "sha": "532e79f0be2e2f29e1c7d78169703036259cd6ba"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-21-当代茶文化与发展/2.20 2.jpg",
+      "mode": "100644",
+      "sha": "4900c04e8eea688a627cbd3f0aef6dda90821887"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-21-当代茶文化与发展/README.md",
+      "mode": "100644",
+      "sha": "134dcf2e4f4ae44f19a2450833058b6d2dd7acbd"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-21-当代茶文化与发展/分析.md",
+      "mode": "100644",
+      "sha": "b49a35bc39dbe551b33975b5b5dbc7bbc0147f54"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-21-当代茶文化与发展/基础数据.csv",
+      "mode": "100644",
+      "sha": "2fec01091fc88e42a8e4bce1461b1c7c5515a130"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-22-吸管与海洋环境/2.20 3.jpg",
+      "mode": "100644",
+      "sha": "0be2a91f6ccd3f2ba3b57f36d13fa96d5128b8d5"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-22-吸管与海洋环境/README.md",
+      "mode": "100644",
+      "sha": "cce54920f712d619f3ebaf9e86e8d22d7e3077d7"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-22-吸管与海洋环境/分析.md",
+      "mode": "100644",
+      "sha": "1b1c3e15fe083385057611777a316ca958d19af7"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-22-吸管与海洋环境/基础数据.csv",
+      "mode": "100644",
+      "sha": "cd2b60ef1f999f0f04b7ff3904f1e272251b00d6"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-23-鲸鱼保护信息图/2.20 4.jpg",
+      "mode": "100644",
+      "sha": "6d88f71f993e92e9cf0e4be1687f1341d7dd18fb"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-23-鲸鱼保护信息图/README.md",
+      "mode": "100644",
+      "sha": "e899941b465f92ded0aad310efee7cd154322811"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-23-鲸鱼保护信息图/分析.md",
+      "mode": "100644",
+      "sha": "f8d96e179fab3b5ee8d2dbf0a98ed98ee47c7755"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-23-鲸鱼保护信息图/基础数据.csv",
+      "mode": "100644",
+      "sha": "be1bc881a1cd83cc8c4726cc39d5d955dadb6f7c"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-25-越红酒知识与制作/2.25.jpg",
+      "mode": "100644",
+      "sha": "9af09e244a0db3dbd6580418825f12677717883f"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-25-越红酒知识与制作/README.md",
+      "mode": "100644",
+      "sha": "8d51aa849687867baa3e37dfeb2710395af41c18"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-25-越红酒知识与制作/分析.md",
+      "mode": "100644",
+      "sha": "7232a7a04c11d910c9c5b55ec3da26fe616299ec"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-25-越红酒知识与制作/基础数据.csv",
+      "mode": "100644",
+      "sha": "cefd54979a93f7357f2aea6b97d655b8ed25f298"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-32-肥皂洗手的力量/3.3.jpg",
+      "mode": "100644",
+      "sha": "82deb0cc67b330e70e6b0d13c1719cf14d6c8fe9"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-32-肥皂洗手的力量/README.md",
+      "mode": "100644",
+      "sha": "ca75c0e66ff1fe3fcec6a8103cee0e18b38fe971"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-32-肥皂洗手的力量/分析.md",
+      "mode": "100644",
+      "sha": "28669362625e02e8e4884fd3c59ea82f87bacdcc"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-32-肥皂洗手的力量/基础数据.csv",
+      "mode": "100644",
+      "sha": "2f1a50dd386578c3e5e2035fc62e4491b39a6f53"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-44-The-hunters-and-the-hunted-捕鲸者与鲸/3.19.jpg",
+      "mode": "100644",
+      "sha": "1d58216f9ecc063828492b47843576292e614d4e"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-44-The-hunters-and-the-hunted-捕鲸者与鲸/README.md",
+      "mode": "100644",
+      "sha": "bf9883c5f25f26d3e8c772e1dfb4f7aa94f487ed"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-44-The-hunters-and-the-hunted-捕鲸者与鲸/分析.md",
+      "mode": "100644",
+      "sha": "d00553ede9346d566bf795f38f25806206e6f1f6"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-44-The-hunters-and-the-hunted-捕鲸者与鲸/基础数据.csv",
+      "mode": "100644",
+      "sha": "7b70d2e504c7bef78896166a57618b2bfd00df37"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-49-全球气候变暖-Global-warming/4.23.jpg",
+      "mode": "100644",
+      "sha": "19ac3af5aa7d2ef94cd1e5054d6850a29f0b6329"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-49-全球气候变暖-Global-warming/README.md",
+      "mode": "100644",
+      "sha": "36e3e0c3669e109db9d6e755936f907c81e7914a"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-49-全球气候变暖-Global-warming/分析.md",
+      "mode": "100644",
+      "sha": "3f332b139a05f7db1a4b31945167108bad643bd4"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-49-全球气候变暖-Global-warming/基础数据.csv",
+      "mode": "100644",
+      "sha": "5fb965b5986b5d5320907020b12a361f29ff9fe4"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-51-Is-it-time-to-pull-the-plug-是否该拔掉插头/4.25.jpg",
+      "mode": "100644",
+      "sha": "a373097f28d1adf94c38bb4a01d5fc67528a5ec3"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-51-Is-it-time-to-pull-the-plug-是否该拔掉插头/README.md",
+      "mode": "100644",
+      "sha": "419bbe4f2a5af1ec9cc005560fd7403db4fefff3"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-51-Is-it-time-to-pull-the-plug-是否该拔掉插头/分析.md",
+      "mode": "100644",
+      "sha": "920df9650aef28f1f61e130ca04d72eeac40445c"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-51-Is-it-time-to-pull-the-plug-是否该拔掉插头/基础数据.csv",
+      "mode": "100644",
+      "sha": "d5823d55f1aba62e342e3c32c1a07fe30df6b0f0"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/README.md",
+      "mode": "100644",
+      "sha": "fe91467a60ebdbb336d170cf6cb523dd277e6ea4"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/00-标签说明.md",
+      "mode": "100644",
+      "sha": "ea77ccecf10b9c318f7e2a8961ff837985bef451"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/README.md",
+      "mode": "100644",
+      "sha": "c3a3a436611d3c70c57bcc5824050a26132d7bfc"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-47-The-Hobbit-by-the-numbers-霍比特人数字图鉴/3.25.jpg",
+      "mode": "100644",
+      "sha": "34352531ed295feb96a3a3d04ce103d983d3683d"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-47-The-Hobbit-by-the-numbers-霍比特人数字图鉴/README.md",
+      "mode": "100644",
+      "sha": "70bfa4b37b2934b95701da348f28f3b709ed1d2c"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-47-The-Hobbit-by-the-numbers-霍比特人数字图鉴/分析.md",
+      "mode": "100644",
+      "sha": "05f6d9ee3485920fe429f7ddc9a57986de806b9c"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-47-The-Hobbit-by-the-numbers-霍比特人数字图鉴/基础数据.csv",
+      "mode": "100644",
+      "sha": "50965499d93167965845f7a227d1c37f6133ec2e"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-52-冠心病相关药材图鉴/4b16aecb00892018086bdfe61b142ef0.jpg",
+      "mode": "100644",
+      "sha": "de80f17fa5b7fe6ef1a29f1dc8191b4ef33ce018"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-52-冠心病相关药材图鉴/README.md",
+      "mode": "100644",
+      "sha": "00b7afcec6399063edb6f3d11a04b17cae023b13"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-52-冠心病相关药材图鉴/分析.md",
+      "mode": "100644",
+      "sha": "3b97ecf5a03155846e3f0b9188dad63e57a356dd"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-52-冠心病相关药材图鉴/基础数据.csv",
+      "mode": "100644",
+      "sha": "7b27ec59c720db29c1bb367eb4d4253ab340cd9e"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-57-你坐对了吗-久坐与坐姿健康/5.10.jpg",
+      "mode": "100644",
+      "sha": "337ae4c8e39273bc3625604f769c77995f8739a4"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-57-你坐对了吗-久坐与坐姿健康/README.md",
+      "mode": "100644",
+      "sha": "001d3954a407da9533332f744ec35847f0c1567a"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-57-你坐对了吗-久坐与坐姿健康/分析.md",
+      "mode": "100644",
+      "sha": "eacc50c47008bbab7656f10f6f85f351cd73e473"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-57-你坐对了吗-久坐与坐姿健康/基础数据.csv",
+      "mode": "100644",
+      "sha": "4cf5929739a6f9bf41c8d49efd0db329925fc834"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/README.md",
+      "mode": "100644",
+      "sha": "a42642af936816731b1c52bd1d0f3b21ec2105c8"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/00-标签说明.md",
+      "mode": "100644",
+      "sha": "d859640026e680040c8dd5c5f8de052bd29ae11b"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/README.md",
+      "mode": "100644",
+      "sha": "a8162a0a96842c40114a99a1b9021bb8b7938655"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史/1.1.jpg",
+      "mode": "100644",
+      "sha": "778d4b4d0b3e065fc961944f7f24c05c45bd6d77"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史/README.md",
+      "mode": "100644",
+      "sha": "8d4a54be74e2149b1d24a1364303709cd299190f"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史/分析.md",
+      "mode": "100644",
+      "sha": "56dd142f05c20b64e80ca709d4b45496acedf84d"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史/基础数据.csv",
+      "mode": "100644",
+      "sha": "8867eef4f516dd0ae64fa8473925813340729e60"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史/1.2.jpg",
+      "mode": "100644",
+      "sha": "ff7b5e7753ac9d426a8eeaac4fc300c060520e29"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史/README.md",
+      "mode": "100644",
+      "sha": "c954b5448f3294e2010a51ccf5e2041e9a16bde9"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史/分析.md",
+      "mode": "100644",
+      "sha": "acd6cb5b11a75ba4bd435c6f24fbdb5c8cf623e6"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史/基础数据.csv",
+      "mode": "100644",
+      "sha": "7ced8286543e4d4b67bc511cdacd5e03b256d88d"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-09-香奈儿品牌发展历程/1.10.jpg",
+      "mode": "100644",
+      "sha": "1e675b10f649ae17e3467a121c37b0f30fd2b399"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-09-香奈儿品牌发展历程/README.md",
+      "mode": "100644",
+      "sha": "513f52cdf06226008811cffac47c0cf971ba24bf"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-09-香奈儿品牌发展历程/分析.md",
+      "mode": "100644",
+      "sha": "16303501ed02c60b71e78ab287b39b19e4399d21"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-09-香奈儿品牌发展历程/基础数据.csv",
+      "mode": "100644",
+      "sha": "9434c4645502ca668223c7e2ea5c798f002d7330"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-12-香港综合格斗发展根源/1.13.jpg",
+      "mode": "100644",
+      "sha": "f79204fd774a963419f2c40b81e9c7be720c8532"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-12-香港综合格斗发展根源/README.md",
+      "mode": "100644",
+      "sha": "3ace79fb05b47e802ae71702e827e5dca286f93c"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-12-香港综合格斗发展根源/分析.md",
+      "mode": "100644",
+      "sha": "2abf305920996c3ccefe70ea0a5c0c1ef7bfae3c"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-12-香港综合格斗发展根源/基础数据.csv",
+      "mode": "100644",
+      "sha": "26ad803049dada05cd7f59eac32dd6af0b38f8d7"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres/48689070e46426f2939214a35e9a9de0.jpg",
+      "mode": "100644",
+      "sha": "37150459de0ff083d81b16f5a5c48f2676220d67"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres/README.md",
+      "mode": "100644",
+      "sha": "09aaa781d202ea76f415a5d92571f15fb06eae7e"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres/分析.md",
+      "mode": "100644",
+      "sha": "69f74e251c69b1661319748451607ea31582fd68"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres/基础数据.csv",
+      "mode": "100644",
+      "sha": "71aee941e6559cc8899262e57737da2e9cc553d1"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres/数据字典.csv",
+      "mode": "100644",
+      "sha": "83dbf4a93ace82af90b9d1904a12455d660fd20c"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-41-130-a-os-de-la-dama-de-hierro-埃菲尔铁塔130年/3.12.jpg",
+      "mode": "100644",
+      "sha": "0625905b3de9fe8b08b57a5afba4207a9914e6ba"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-41-130-a-os-de-la-dama-de-hierro-埃菲尔铁塔130年/README.md",
+      "mode": "100644",
+      "sha": "11216a4a2c6441218cb0ebf938cef1c313aa5254"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-41-130-a-os-de-la-dama-de-hierro-埃菲尔铁塔130年/分析.md",
+      "mode": "100644",
+      "sha": "9fb84151d9d6e907b288f909a509b5cf1d94ab4c"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-41-130-a-os-de-la-dama-de-hierro-埃菲尔铁塔130年/基础数据.csv",
+      "mode": "100644",
+      "sha": "790f1804d93ec8f699acfdbb8b1ece7cf3ef26fc"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-54-Astronomy-of-the-Six-Dynasties-220-581-AD-in-Jinling-六朝金陵天文学/05b5d2e830e8495f0272f2db4fc9c22c.jpg",
+      "mode": "100644",
+      "sha": "90c070cba07ca0c7075ad4da2eaf3cc198b6db9f"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-54-Astronomy-of-the-Six-Dynasties-220-581-AD-in-Jinling-六朝金陵天文学/README.md",
+      "mode": "100644",
+      "sha": "43e1e858cced727e9ec1e4bdc506da68ddc7b689"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-54-Astronomy-of-the-Six-Dynasties-220-581-AD-in-Jinling-六朝金陵天文学/分析.md",
+      "mode": "100644",
+      "sha": "2fcf142be9b8a3dd1f3efdefae3db372d3f2a141"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-54-Astronomy-of-the-Six-Dynasties-220-581-AD-in-Jinling-六朝金陵天文学/基础数据.csv",
+      "mode": "100644",
+      "sha": "ad80f5235d1356baa341e5d6e4dc92eab75cfeaf"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/README.md",
+      "mode": "100644",
+      "sha": "96842a8ecac13a43cf3dc392631cc8bdc5841bbf"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/00-标签说明.md",
+      "mode": "100644",
+      "sha": "f5b66efff62f41e83430efe14556b42f2b7035dd"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-11-纸扎艺术制作技艺/1.12.jpg",
+      "mode": "100644",
+      "sha": "88abf735eca93a7fd3e745ca423aeca524d5f5c1"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-11-纸扎艺术制作技艺/README.md",
+      "mode": "100644",
+      "sha": "3ae15a274285e0d1cfa4f3a688c2106a0f06bc6d"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-11-纸扎艺术制作技艺/分析.md",
+      "mode": "100644",
+      "sha": "d3367b97eee18f6ad96d7213ab1c177ab84d22cf"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-11-纸扎艺术制作技艺/基础数据.csv",
+      "mode": "100644",
+      "sha": "adb1b1dffd8cc166d55b5d2bf80b3b621be6fba5"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-15-中国戏曲动作与角色知识图/1.19.jpg",
+      "mode": "100644",
+      "sha": "a3baf95935677e304e3bbaf9f461197e4a1902ca"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-15-中国戏曲动作与角色知识图/README.md",
+      "mode": "100644",
+      "sha": "e2abf0bdec1cd5570480ce7a9dde771401389b93"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-15-中国戏曲动作与角色知识图/分析.md",
+      "mode": "100644",
+      "sha": "063de7619ff8f1826febe55546dc95baf600cb0b"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-15-中国戏曲动作与角色知识图/基础数据.csv",
+      "mode": "100644",
+      "sha": "b9c0418cdc47d60e19669371494925e38ef032a3"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-26-桃花坞年画制作与文化/2.26.jpg",
+      "mode": "100644",
+      "sha": "2118f3b2b829e621b0e52f4a9e47770e84c66814"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-26-桃花坞年画制作与文化/README.md",
+      "mode": "100644",
+      "sha": "c794fbc9994cb81e59059546da9ff00d796096d7"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-26-桃花坞年画制作与文化/分析.md",
+      "mode": "100644",
+      "sha": "f4d5c7c16a8529cb311e5373c01ef16998d954ab"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-26-桃花坞年画制作与文化/基础数据.csv",
+      "mode": "100644",
+      "sha": "a9f703821e4fd3a1d20317e26c2b6b0a22fd2623"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-33-睡前活动与助眠/3.6.jpg",
+      "mode": "100644",
+      "sha": "b7d1b143fd919df58ca04d4f4cee673dafff66ae"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-33-睡前活动与助眠/README.md",
+      "mode": "100644",
+      "sha": "1ca7de7e32cd2ecdc1e8b80cf116f1f07fa2df08"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-33-睡前活动与助眠/分析.md",
+      "mode": "100644",
+      "sha": "ff151a4304ee19121f507acf7249786eab0fea98"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-33-睡前活动与助眠/基础数据.csv",
+      "mode": "100644",
+      "sha": "44a9aca5eeb1594bdeafb73a303cf90c8c3c41af"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-53-Fresh-Noodles-拉面知识与制作/4b38e194c1b680c2b1affc2ce9199c78.jpg",
+      "mode": "100644",
+      "sha": "35a220a434107ee6983ec251f81418bbe43759ee"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-53-Fresh-Noodles-拉面知识与制作/README.md",
+      "mode": "100644",
+      "sha": "dcee24ccf7b2bbf4f6e9096d2456b1d3eac0d57a"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-53-Fresh-Noodles-拉面知识与制作/分析.md",
+      "mode": "100644",
+      "sha": "35ccf0def43279a6854931c93a23f854b4d37635"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-53-Fresh-Noodles-拉面知识与制作/基础数据.csv",
+      "mode": "100644",
+      "sha": "9b9bf53f4e3e7c469e9a531ce6be78cd7d0ed620"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/README.md",
+      "mode": "100644",
+      "sha": "ff88ed717f27f53b82843d28c0361762bfe10201"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/00-标签说明.md",
+      "mode": "100644",
+      "sha": "7fc6b85060a6b7b9539ba1114fcfe1356ed98704"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程/1.7.jpg",
+      "mode": "100644",
+      "sha": "267847f080857e94c091076f8d0aea510c7fcedb"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程/README.md",
+      "mode": "100644",
+      "sha": "b2f2a126955eaecf6046cce0ef53aad700469f88"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程/分析.md",
+      "mode": "100644",
+      "sha": "84086be3a5acf26bebb605f9bcc3ba91293d6381"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程/基础数据.csv",
+      "mode": "100644",
+      "sha": "d3e0497320024c9d884648938770dec920252b93"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-34-婚礼大小事/3.9.jpg",
+      "mode": "100644",
+      "sha": "5fc3dedc057c448a4d57b4a8722c7fd6c68d4cf2"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-34-婚礼大小事/README.md",
+      "mode": "100644",
+      "sha": "e944b32e58682200408cd60f46cd237714b3cfd5"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-34-婚礼大小事/分析.md",
+      "mode": "100644",
+      "sha": "1258137e0a41e1f7a7467ab1ad35ad0f38d13787"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-34-婚礼大小事/基础数据.csv",
+      "mode": "100644",
+      "sha": "d5e68df1a1355eea6ae9d79447f191be2fe3ec76"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-42-Cracking-the-enigma-兵马俑制作与复原过程/3.16.jpg",
+      "mode": "100644",
+      "sha": "eddd5e28609f4a2db5ca00a098f415b9ecfa925d"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-42-Cracking-the-enigma-兵马俑制作与复原过程/README.md",
+      "mode": "100644",
+      "sha": "a39b6d85ff7d028e4a3e570bc774f26da92b332f"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-42-Cracking-the-enigma-兵马俑制作与复原过程/分析.md",
+      "mode": "100644",
+      "sha": "95f7dbfcd21eb14abfd9c2ab71096dbaf5934354"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-42-Cracking-the-enigma-兵马俑制作与复原过程/基础数据.csv",
+      "mode": "100644",
+      "sha": "841c5abefdad1e7dba657f48f5fc43f2d075379f"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-46-Platform-360-协作平台工作流程/3.24.jpg",
+      "mode": "100644",
+      "sha": "6e49a8ebafe02ce45f37811ed4308518580e6ec7"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-46-Platform-360-协作平台工作流程/README.md",
+      "mode": "100644",
+      "sha": "ee60eefde64a599560b57aa7fcd06686780b95b9"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-46-Platform-360-协作平台工作流程/分析.md",
+      "mode": "100644",
+      "sha": "36401277fa58b0e26de4eb4c08b8d242838233a7"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-46-Platform-360-协作平台工作流程/基础数据.csv",
+      "mode": "100644",
+      "sha": "d1d68ec8df2fbc6343b479892430a78893578551"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-56-Future-Food-2040-未来植物肉生产/5.7.jpg",
+      "mode": "100644",
+      "sha": "bc5b57ec13dd2342e2dcd62c2628a39d29da0874"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-56-Future-Food-2040-未来植物肉生产/README.md",
+      "mode": "100644",
+      "sha": "b4ec3504cc6c1db53adf460074a21cdf99a16095"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-56-Future-Food-2040-未来植物肉生产/分析.md",
+      "mode": "100644",
+      "sha": "76f15c7c016c10ce813be226b95a1fb7cd5a7111"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-56-Future-Food-2040-未来植物肉生产/基础数据.csv",
+      "mode": "100644",
+      "sha": "e71191abd1b218dcb867a0bb8bfda72a07c0cec7"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/README.md",
+      "mode": "100644",
+      "sha": "6942af22c6ac90ba3271409bb374a55ffe3ab541"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/00-标签说明.md",
+      "mode": "100644",
+      "sha": "a7e733a25e3b3b44536a767d1ee33fbcdeca7d0a"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-13-交通枢纽空间案例比较/1.15.jpg",
+      "mode": "100644",
+      "sha": "7a64112890df0dee8f141af2824967d85ac66ddd"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-13-交通枢纽空间案例比较/README.md",
+      "mode": "100644",
+      "sha": "e9ca19454e8dc07e7a5f8660f9913a22d7ec2e68"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-13-交通枢纽空间案例比较/分析.md",
+      "mode": "100644",
+      "sha": "a6f2d4d3c1afeb2a8caf53386621eebca95cfee4"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-13-交通枢纽空间案例比较/基础数据.csv",
+      "mode": "100644",
+      "sha": "9689ed49d3ce0d987bb2d0f3974cdbce2eff79f7"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-16-泰米尔纳德邦女性社会状况/1.20.jpg",
+      "mode": "100644",
+      "sha": "aa753a4bea7a4902aafae2a6c7c2d0dc553237b6"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-16-泰米尔纳德邦女性社会状况/README.md",
+      "mode": "100644",
+      "sha": "1fc9949ac41b1a1dd43d6f9228606c3b2151e7d3"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-16-泰米尔纳德邦女性社会状况/分析.md",
+      "mode": "100644",
+      "sha": "e312d7e4488f0912ec2131ce3bfd65bc0c2bc1f6"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-16-泰米尔纳德邦女性社会状况/基础数据.csv",
+      "mode": "100644",
+      "sha": "401cdce2adb95d30fa2dde2f23cdd6b697dc70d2"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/README.md",
+      "mode": "100644",
+      "sha": "ab785cacb84fda0515df022670004b076021e6b4"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/00-标签说明.md",
+      "mode": "100644",
+      "sha": "c8a9140050e8ef1aa9d929f8576a8e6a63f0e1c0"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化/1.6.jpg",
+      "mode": "100644",
+      "sha": "12d2805d8d383f471ffa9b66e23c17cfcadd00ef"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化/README.md",
+      "mode": "100644",
+      "sha": "96af9905136823a27a249571815330c45c3780f4"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化/分析.md",
+      "mode": "100644",
+      "sha": "dab0f08889775f86272bb56ff9dc58269ff45559"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化/基础数据.csv",
+      "mode": "100644",
+      "sha": "40f819d2cc6d66327549a6d6a87880fb1e386218"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-08-中国传统民居地域类型/1.9.jpg",
+      "mode": "100644",
+      "sha": "1e8086a72aca9ff4377aae1636bdf3a59930f7ef"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-08-中国传统民居地域类型/README.md",
+      "mode": "100644",
+      "sha": "fa3cdf0a5c5c3e8c2339910c033d0b4c98714985"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-08-中国传统民居地域类型/分析.md",
+      "mode": "100644",
+      "sha": "db5c2f43646f6d5e0896ab9deefc4c7211892f00"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-08-中国传统民居地域类型/基础数据.csv",
+      "mode": "100644",
+      "sha": "3dfa703b42d9a87ac644919897b2b4fea35579dd"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-19-象牙贸易与偷猎/1.25.jpg",
+      "mode": "100644",
+      "sha": "e485b37b154e578c0631e96bbaa1c7158d5db37f"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-19-象牙贸易与偷猎/README.md",
+      "mode": "100644",
+      "sha": "945df0fcda003226901ef7b59b3e754627fd49d8"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-19-象牙贸易与偷猎/分析.md",
+      "mode": "100644",
+      "sha": "c4cdede1fc1327eb352082b1b2bc85472df9d54f"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-19-象牙贸易与偷猎/基础数据.csv",
+      "mode": "100644",
+      "sha": "0906f6b0f0e03e24a6814b33acc9a9899a2b1d9f"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-20-印度巨型雕像/2.20.jpg",
+      "mode": "100644",
+      "sha": "65d544baf4ba4257175a9ae99c0eccae2d61b8c2"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-20-印度巨型雕像/README.md",
+      "mode": "100644",
+      "sha": "59ba082201841a7144d7e54787201f2ebb87485a"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-20-印度巨型雕像/分析.md",
+      "mode": "100644",
+      "sha": "c82a9894542ccd18c3b038db3aa5a251f648b0f8"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-20-印度巨型雕像/基础数据.csv",
+      "mode": "100644",
+      "sha": "299d3f3caadd32152fc751d10ac579a47dafb8f5"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-24-墨西哥美洲豹保护/2.24.jpg",
+      "mode": "100644",
+      "sha": "02b15921c0677859771082fca74f49e210ce83ba"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-24-墨西哥美洲豹保护/README.md",
+      "mode": "100644",
+      "sha": "7e474525c847d08ce98ab913f87767bcaffd1a44"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-24-墨西哥美洲豹保护/分析.md",
+      "mode": "100644",
+      "sha": "5ad91f9b080c5bde4cad9da6c9a99d3ee5c3b47b"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-24-墨西哥美洲豹保护/基础数据.csv",
+      "mode": "100644",
+      "sha": "b1342d101c1ebbe349a7fe77a575c03a6329b0c4"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/02-图像元数据.csv",
+      "mode": "100644",
+      "sha": "c7663aec59f79e1ac95b9ea880eb67cffad2a83b"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/03-基础视觉元素.csv",
+      "mode": "100644",
+      "sha": "9401d96c3f5579f4e7114559e13751e6bec23d24"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/04-属性字段字典.csv",
+      "mode": "100644",
+      "sha": "d39de0d1d0a495c392b7d09b0b4d0ce8577f9ee4"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/05-分类与标签.csv",
+      "mode": "100644",
+      "sha": "8d925f729df9dfc5649867772592504dae330cda"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/06-编码映射.csv",
+      "mode": "100644",
+      "sha": "44301d529381fb15cedda2ae9ae07d1578e77470"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/07-制作流程.csv",
+      "mode": "100644",
+      "sha": "0be729f217e4b5982be5975daee3a5ae42bd5575"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/08-数据限制.csv",
+      "mode": "100644",
+      "sha": "0b9d6d81f8685f9f9e29b3cf557b111b3e88ccea"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/README.md",
+      "mode": "100644",
+      "sha": "4a3e338451fd02ce01263991fc7f64490897936c"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/a2121f9ef7dae652b65823a8aba9d900.jpg",
+      "mode": "100644",
+      "sha": "892606113cca51c8b572281d69b37e4907e62381"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/分析.md",
+      "mode": "100644",
+      "sha": "a60962d22b1d5206f96ef8060404125a1e7e8054"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/可视化拆解.xlsx",
+      "mode": "100644",
+      "sha": "ebed5f3d2d2ede0d753874f48cbc7a1c688a9842"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/基础数据.csv",
+      "mode": "100644",
+      "sha": "3051b78c08af10ec08044581cac0dd056668c604"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/数据字典.csv",
+      "mode": "100644",
+      "sha": "91b0520bab8beb5ac58f13cd04e4afc073d0d2a1"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/数据局限.md",
+      "mode": "100644",
+      "sha": "3d39f74dd82bd16c9301d554eb5addf186a24200"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-58-Environmental-Collaboration-Office-密尔沃基环保协作办公室/5.16.jpg",
+      "mode": "100644",
+      "sha": "e786907217cb4e0fe180dd73ed54b8bfa6d56747"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-58-Environmental-Collaboration-Office-密尔沃基环保协作办公室/README.md",
+      "mode": "100644",
+      "sha": "f9fa45e986354b24eda669a0a1fdd1f8c920720a"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-58-Environmental-Collaboration-Office-密尔沃基环保协作办公室/分析.md",
+      "mode": "100644",
+      "sha": "28d5823a00d77f8e5320796e9ed04264c25e539b"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-58-Environmental-Collaboration-Office-密尔沃基环保协作办公室/基础数据.csv",
+      "mode": "100644",
+      "sha": "717b9a2ca6c0d5208c7abae17ef02d65c9ffeb34"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/README.md",
+      "mode": "100644",
+      "sha": "77fc2752b43f28215d5414e49a3ba81e25c23223"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/00-标签说明.md",
+      "mode": "100644",
+      "sha": "d4ea6a5f98213aef55242246bd11f14b54bead74"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-07-图坦卡蒙陵墓发现与文物/1.8.jpg",
+      "mode": "100644",
+      "sha": "505c8d5d0e5f52b6e08584a33291220da58cca74"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-07-图坦卡蒙陵墓发现与文物/README.md",
+      "mode": "100644",
+      "sha": "60d2347ab69b0943d9b2e58b90b3913878f7f652"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-07-图坦卡蒙陵墓发现与文物/分析.md",
+      "mode": "100644",
+      "sha": "306c336df52ccb9a2a2539177f07f99c95302ef3"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-07-图坦卡蒙陵墓发现与文物/基础数据.csv",
+      "mode": "100644",
+      "sha": "c9526587f6e8a080da1454be52f157a06936591d"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-59-PPT-S29-I1/README.md",
+      "mode": "100644",
+      "sha": "494c77b3c137cc1aaa612a16f4a8b9aa68688d4a"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-59-PPT-S29-I1/slide29_image1.jpg",
+      "mode": "100644",
+      "sha": "ed2cd87291b15b384ba337f6e20e99848c62068a"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-59-PPT-S29-I1/分析.md",
+      "mode": "100644",
+      "sha": "e8e003e8f8e9bcbdacb58d14cd81bdd0b25e8125"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-59-PPT-S29-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "a0ebc4d9cf5b176d7b852cd82ce1e18f4f6e1c3d"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-60-PPT-S29-I2/README.md",
+      "mode": "100644",
+      "sha": "5d75ba371f8f105ef6f991a2774bfbcd89bfad14"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-60-PPT-S29-I2/slide29_image2.jpg",
+      "mode": "100644",
+      "sha": "6a740eff2b14636d0f9e70b2e4855c78929305fa"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-60-PPT-S29-I2/分析.md",
+      "mode": "100644",
+      "sha": "7614c2b47220dc77f35dab03d4230ede24aed316"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-60-PPT-S29-I2/基础数据.csv",
+      "mode": "100644",
+      "sha": "f4ad46d6330b377ade03bcfb642c925aa7720d0d"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/README.md",
+      "mode": "100644",
+      "sha": "346a02342a0a649a9e7303b7409ff24949a8f66c"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/00-标签说明.md",
+      "mode": "100644",
+      "sha": "83257f99a7e9ae1b6e9c40be136c47b58a73ee7f"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-61-PPT-S06-I1/README.md",
+      "mode": "100644",
+      "sha": "bb2236a2480e44c513f38f4d4b59013532547f37"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-61-PPT-S06-I1/slide06_image1.jpg",
+      "mode": "100644",
+      "sha": "6d128738c90698b2c9e9eb50d56b68a518309f69"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-61-PPT-S06-I1/分析.md",
+      "mode": "100644",
+      "sha": "4ab6938df955d920419bda4084bc431ebe65cf1e"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-61-PPT-S06-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "499b46c05c08b61ae4a4a27700af79e8ba7bb166"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-62-PPT-S07-I0/README.md",
+      "mode": "100644",
+      "sha": "f0295351a28314608359a12723f3f4ff3ce01bf8"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-62-PPT-S07-I0/slide07_image0.jpg",
+      "mode": "100644",
+      "sha": "3fc064284d21c2132a650ea9baaaff36c5be92eb"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-62-PPT-S07-I0/分析.md",
+      "mode": "100644",
+      "sha": "28eca62c3b165839a660e058df3c869f9fe06e37"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-62-PPT-S07-I0/基础数据.csv",
+      "mode": "100644",
+      "sha": "045c8f3b1630989e9be76d5a5eb5b031d94a63c5"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/README.md",
+      "mode": "100644",
+      "sha": "8a30a36fa7e4594846981429aae9f940005bb012"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/00-标签说明.md",
+      "mode": "100644",
+      "sha": "ec6963b095a2bfb2ff4c8c876c5ccb560ba02697"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-63-PPT-S31-I1/README.md",
+      "mode": "100644",
+      "sha": "8816690af4ff8431553960e7f43ccb169d60fe1a"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-63-PPT-S31-I1/slide31_image1.png",
+      "mode": "100644",
+      "sha": "a800eeeac7c77ff2ae968812f81359a698b4173a"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-63-PPT-S31-I1/分析.md",
+      "mode": "100644",
+      "sha": "97732b370db99b31ebd9d8582930e7ee59d617e7"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-63-PPT-S31-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "8d5a2032bef2681f20f321fc2b87d3f2bd7667dc"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-64-PPT-S31-I2/README.md",
+      "mode": "100644",
+      "sha": "601e9e053e47ab472b03490e4bbb33da3d6b27ac"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-64-PPT-S31-I2/slide31_image2.jpg",
+      "mode": "100644",
+      "sha": "2b2786bac59ff317e20f5a4553e8b45b79d22e9a"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-64-PPT-S31-I2/分析.md",
+      "mode": "100644",
+      "sha": "8bd7673065a402e3b5ca141a6c0adef93d1baec9"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-64-PPT-S31-I2/基础数据.csv",
+      "mode": "100644",
+      "sha": "46de881680438c5d0ea02b91744b34f8132546e8"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/README.md",
+      "mode": "100644",
+      "sha": "137ac7599610624329bd328deeeef58561cd3dfd"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/00-标签说明.md",
+      "mode": "100644",
+      "sha": "dc9411de02dd736729e7d47da80b4ced528722e5"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-65-PPT-S23-I1/README.md",
+      "mode": "100644",
+      "sha": "bd1e7f58c2afb8b255921ef3f3092b39902e694f"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-65-PPT-S23-I1/slide23_image1.jpg",
+      "mode": "100644",
+      "sha": "b7ba0e17086ef4a4cb749a8fabb6ef65ae9f5b62"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-65-PPT-S23-I1/分析.md",
+      "mode": "100644",
+      "sha": "c78953f3162604e7039658cffe808496bf0f2a00"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-65-PPT-S23-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "f8e44392fa2aa030b40190604258bf543c52fd5c"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-66-PPT-S32-I2/README.md",
+      "mode": "100644",
+      "sha": "07e6ac736c172b6512f9dd2b8a070d9294d2a896"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-66-PPT-S32-I2/slide32_image2.jpg",
+      "mode": "100644",
+      "sha": "361c086c3d9b78d09214000d9bb18334849d9e37"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-66-PPT-S32-I2/分析.md",
+      "mode": "100644",
+      "sha": "409b635777e6f4a0b1b8e8910005ad6a20b89490"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-66-PPT-S32-I2/基础数据.csv",
+      "mode": "100644",
+      "sha": "9c6e7e213b000a5511959eea8bf4cc1b8695fa7a"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/README.md",
+      "mode": "100644",
+      "sha": "aefcd26aa271cbdfce0aa8f8efe14ba7ae857caa"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/00-标签说明.md",
+      "mode": "100644",
+      "sha": "b8961923820d20c909a4ccd9505858f04ad9645a"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-10-老虎解剖、种群与保护信息/1.11.jpg",
+      "mode": "100644",
+      "sha": "c2d68f338ff4cd26af8888f7a464e690483f4d98"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-10-老虎解剖、种群与保护信息/README.md",
+      "mode": "100644",
+      "sha": "bb1f2d01e4d79c2e3fc0aa2ae6baf0dc6d40200f"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-10-老虎解剖、种群与保护信息/分析.md",
+      "mode": "100644",
+      "sha": "6bf4041a50fd0ae5cd187b46eed024a0879b749b"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-10-老虎解剖、种群与保护信息/基础数据.csv",
+      "mode": "100644",
+      "sha": "b50335a71ea8871ed8f1042a3ba72df72d7e4d59"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-27-睡眠结构与睡眠障碍/2.27.jpg",
+      "mode": "100644",
+      "sha": "6bced097168f5ced42c40042b757056b3586bd99"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-27-睡眠结构与睡眠障碍/README.md",
+      "mode": "100644",
+      "sha": "f6db3f692962509bbbd458dcf1e69ba85a8d141e"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-27-睡眠结构与睡眠障碍/分析.md",
+      "mode": "100644",
+      "sha": "3db373740bc8245b4599ba8fa69e2cd244e1d1db"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-27-睡眠结构与睡眠障碍/基础数据.csv",
+      "mode": "100644",
+      "sha": "31c1dafe7d2cd857b8cd75df7a6f93d5e9a1c11e"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-30-冬季登山安全装备/3.1.jpg",
+      "mode": "100644",
+      "sha": "73308b6e625eb9e9506747fff0c54f899a7cf3ff"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-30-冬季登山安全装备/README.md",
+      "mode": "100644",
+      "sha": "d0f3bb31e03fbac89608a8a0330f23bf6957496f"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-30-冬季登山安全装备/分析.md",
+      "mode": "100644",
+      "sha": "6a0040b0c07f9216713ff9f3c4ae605341868569"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-30-冬季登山安全装备/基础数据.csv",
+      "mode": "100644",
+      "sha": "b7d42fcfbc6cf6355dec73c3077960d2403a90ec"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-35-大教堂建筑结构/3.10.jpg",
+      "mode": "100644",
+      "sha": "7a1b9cf93bbc47137683e14c94de0f6fdc59bbab"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-35-大教堂建筑结构/README.md",
+      "mode": "100644",
+      "sha": "d0bcc6b7705830e02c2860f62cd5f8b73606b522"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-35-大教堂建筑结构/分析.md",
+      "mode": "100644",
+      "sha": "887c501855e462ab62d66f19dcf7dfa37f59fa9a"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-35-大教堂建筑结构/基础数据.csv",
+      "mode": "100644",
+      "sha": "aba5bb976bb1bee2f6144fa2300caf8790351819"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-43-泰国寺庙建筑结构与历史/3.18.jpg",
+      "mode": "100644",
+      "sha": "9dbb627a5e6a51ba0d7b534300b5a38ea77252cd"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-43-泰国寺庙建筑结构与历史/README.md",
+      "mode": "100644",
+      "sha": "87bcf8bee55c705bf4a0f978b67efe72ae95388e"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-43-泰国寺庙建筑结构与历史/分析.md",
+      "mode": "100644",
+      "sha": "e887426ea5de5df37b8d8cec77eaff56701498bd"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-43-泰国寺庙建筑结构与历史/基础数据.csv",
+      "mode": "100644",
+      "sha": "0f370cc0d00bdfb9e3d079808feb6b41f1ca4835"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-低头看手机的身体影响/3.26.jpg",
+      "mode": "100644",
+      "sha": "bc11c14dbd4f1843ae9171a7cc3430e0fc7093c7"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-低头看手机的身体影响/README.md",
+      "mode": "100644",
+      "sha": "48a4019290e28c0f460dd6e21a2ecc56dbc1fe6c"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-低头看手机的身体影响/分析.md",
+      "mode": "100644",
+      "sha": "75fb547c4785908781b74882a950688456bf3469"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-低头看手机的身体影响/基础数据.csv",
+      "mode": "100644",
+      "sha": "47bcba545ac79bb633f66f5d2cc40a9bcbf36629"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-50-妙方止咳-Prescription-of-relieving-cough/4.25 1.jpg",
+      "mode": "100644",
+      "sha": "17e1a0c80a736a007d8fc3e9a93b012b3b174bed"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-50-妙方止咳-Prescription-of-relieving-cough/README.md",
+      "mode": "100644",
+      "sha": "b2651d0eccc58c90a6be4c7465381fab9c9ce72b"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-50-妙方止咳-Prescription-of-relieving-cough/分析.md",
+      "mode": "100644",
+      "sha": "0fa0d73887785f7a0731071d59c08dd72318e279"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-50-妙方止咳-Prescription-of-relieving-cough/基础数据.csv",
+      "mode": "100644",
+      "sha": "8bac2eee04efcb35fb15716e64ba49bda729d021"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-55-Personalized-Medicine-个性化医疗/5.6.jpg",
+      "mode": "100644",
+      "sha": "1109ea7fc7d929f59ff48c728b25c62198013f36"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-55-Personalized-Medicine-个性化医疗/README.md",
+      "mode": "100644",
+      "sha": "6eeecc920e203e8fc462f539f2fa7fbc91ffbc5a"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-55-Personalized-Medicine-个性化医疗/分析.md",
+      "mode": "100644",
+      "sha": "46c090635aad6d328553c0df6c2f18f72e1e408c"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-55-Personalized-Medicine-个性化医疗/基础数据.csv",
+      "mode": "100644",
+      "sha": "c556fd79b55ace6ea4594cc9bac13dfee851656c"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/README.md",
+      "mode": "100644",
+      "sha": "86f7041d292e6ebe44d54b110f8dc6aeb6c2b81f"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/00-标签说明.md",
+      "mode": "100644",
+      "sha": "874cf66ed2946d43568e5a9657e95476e56b9d78"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-67-PPT-S34-I1/README.md",
+      "mode": "100644",
+      "sha": "014702e57770c47f9d88baf4f6673519bd3748e4"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-67-PPT-S34-I1/slide34_image1.jpg",
+      "mode": "100644",
+      "sha": "7c6b392da87bf565d0a1b05dcd574d32ac64bdd0"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-67-PPT-S34-I1/分析.md",
+      "mode": "100644",
+      "sha": "8538a0c8a9a7dd865b822e53e1aaf692a94c969e"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-67-PPT-S34-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "2f2d138c191349e144e284de31a997ee37b9dc1e"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-68-PPT-S34-I2/README.md",
+      "mode": "100644",
+      "sha": "9960a755cc9fc49723bc8f1bf9a46afa46532b01"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-68-PPT-S34-I2/slide34_image2.jpg",
+      "mode": "100644",
+      "sha": "ba490d3c88169ac9f774cded87db04c16488c030"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-68-PPT-S34-I2/分析.md",
+      "mode": "100644",
+      "sha": "ca2894a44f1ff9b1eb9628ada8cadecfeac492c2"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-68-PPT-S34-I2/基础数据.csv",
+      "mode": "100644",
+      "sha": "2eeee8e1ee9f74385acaed1526c6821a5e056e58"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/README.md",
+      "mode": "100644",
+      "sha": "130387460905545df68d9409bc397bf5759e2c42"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/00-标签说明.md",
+      "mode": "100644",
+      "sha": "6f7e88eb55c7a86aa7003280fa8a99cb3fe096c4"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-69-PPT-S35-I0/README.md",
+      "mode": "100644",
+      "sha": "715b119e6e71fafa969ef7f4808389ad3597527a"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-69-PPT-S35-I0/slide35_image0.jpg",
+      "mode": "100644",
+      "sha": "e6d69e4eca3123e7dcca837a41f4bb35c974d3d3"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-69-PPT-S35-I0/分析.md",
+      "mode": "100644",
+      "sha": "734f6d680abad5d61263d8cb744caea0a70aed71"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-69-PPT-S35-I0/基础数据.csv",
+      "mode": "100644",
+      "sha": "7055be4c63087aceec22ab8061f93dfe6d7330cd"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-70-PPT-S35-I1/README.md",
+      "mode": "100644",
+      "sha": "e35d724eebb704eceddc3ffda9dc24b3916b8953"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-70-PPT-S35-I1/slide35_image1.jpg",
+      "mode": "100644",
+      "sha": "1e45a033addc8255431d03dc0d987fdd0646221d"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-70-PPT-S35-I1/分析.md",
+      "mode": "100644",
+      "sha": "38e1d41b3f0940b66df5317d514a6d2b64342987"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-70-PPT-S35-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "436cc521106cfdb92145ad2bb6947bbd1f6744db"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/README.md",
+      "mode": "100644",
+      "sha": "7432774c1574329b651c3816a5e36dafce8be52e"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/00-标签说明.md",
+      "mode": "100644",
+      "sha": "92bc2c6711811c4dd131848f88ea28b8e581dce0"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代/1.3.jpg",
+      "mode": "100644",
+      "sha": "72e1626de99c2d6ee2bc3aab9c1744381cd585de"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代/README.md",
+      "mode": "100644",
+      "sha": "b267c3fe423389c4eb8049536ce1b0a9cdbbd472"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代/分析.md",
+      "mode": "100644",
+      "sha": "19f0a26800393adf7da46098818ae93b0d03117d"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代/基础数据.csv",
+      "mode": "100644",
+      "sha": "48d9870a0762ec28bc571e9b0f3288ca5ca51210"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-28-红菊苣生产与供应链/2.28.jpg",
+      "mode": "100644",
+      "sha": "83ca956b5e1a4ac033997cf30f5f8e51c0ea2c4a"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-28-红菊苣生产与供应链/README.md",
+      "mode": "100644",
+      "sha": "eebed19c24be46a8e305b937431c54839406d519"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-28-红菊苣生产与供应链/分析.md",
+      "mode": "100644",
+      "sha": "5a065736db920598455cf0d907cb0181a1a00473"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-28-红菊苣生产与供应链/基础数据.csv",
+      "mode": "100644",
+      "sha": "96b518424ecc8ccf8e2c51fbc62425c72f5904d5"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-36-北京中轴线历史演变/3.11.jpg",
+      "mode": "100644",
+      "sha": "44fbf047dc366c81fc8ce77723dbb88f0f6d7f16"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-36-北京中轴线历史演变/README.md",
+      "mode": "100644",
+      "sha": "3bb199db18de703705e98fb79ffdea01496f4c6e"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-36-北京中轴线历史演变/分析.md",
+      "mode": "100644",
+      "sha": "490c791baf9f21f41233b1c81fc5c325bc93da26"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-36-北京中轴线历史演变/基础数据.csv",
+      "mode": "100644",
+      "sha": "8232edeaf2c920544acfa1a17a68dbca5a2397e0"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-45-金庸武侠作品与人物信息图/3.21.jpg",
+      "mode": "100644",
+      "sha": "e6446874abf70d88edc786122c78929a5f760585"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-45-金庸武侠作品与人物信息图/README.md",
+      "mode": "100644",
+      "sha": "ce40c9b85b3cfb1683a7da9093e03f77b9c1a642"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-45-金庸武侠作品与人物信息图/分析.md",
+      "mode": "100644",
+      "sha": "9a27b02c9b80f2b9e163c1e039ce326126404dc5"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-45-金庸武侠作品与人物信息图/基础数据.csv",
+      "mode": "100644",
+      "sha": "5b7e79b4bab1acd86d6efce37b040ce6c073dba6"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/README.md",
+      "mode": "100644",
+      "sha": "3f749f55d672426272d0b2e3f82c15a495f5aee8"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/00-标签说明.md",
+      "mode": "100644",
+      "sha": "13f8d35ca058bae06b2ff41ec46653720c92aa60"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-17-现代肉鸡产业链三维信息图/1.22.jpg",
+      "mode": "100644",
+      "sha": "8fda8b534fe4a9164579e8b847183a67b463ff82"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-17-现代肉鸡产业链三维信息图/README.md",
+      "mode": "100644",
+      "sha": "4452d666a6e059120b765737e1df07c42bd79207"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-17-现代肉鸡产业链三维信息图/分析.md",
+      "mode": "100644",
+      "sha": "99141f15e00e28806259faaae66eeaad529439ae"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-17-现代肉鸡产业链三维信息图/基础数据.csv",
+      "mode": "100644",
+      "sha": "a9afe8a4a8ba640e42e0e236dfc34d4eff2b6760"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-29-疫情期间健身图鉴/2.29.jpg",
+      "mode": "100644",
+      "sha": "31f79f74de3db03f4ea9e87fb3e9e091e9be384f"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-29-疫情期间健身图鉴/README.md",
+      "mode": "100644",
+      "sha": "97888397f79d61a59736533aa26c3c166fb4e461"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-29-疫情期间健身图鉴/分析.md",
+      "mode": "100644",
+      "sha": "73e80483bc05ad4ffb7724708b25f157eab093b8"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-29-疫情期间健身图鉴/基础数据.csv",
+      "mode": "100644",
+      "sha": "570fa377bd2f2fd8448960bf763237756ecc68c5"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/README.md",
+      "mode": "100644",
+      "sha": "7caad7eb52a2377900084417718183b9e49da1ae"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/00-标签说明.md",
+      "mode": "100644",
+      "sha": "bee68360c0d16e70382af4d455a04d067044f1e3"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云/README.md",
+      "mode": "100644",
+      "sha": "6dba42a958934814ac62117613aa081394952b92"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云/image(3).png",
+      "mode": "100644",
+      "sha": "440994ad32d36ffdfc0e33acf00bbef4f2e7d60d"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云/分析.md",
+      "mode": "100644",
+      "sha": "e3de26b48b8ff427121b06c0007b15036e1b15d2"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云/基础数据.csv",
+      "mode": "100644",
+      "sha": "5454ff71c2e667600b5d21f4980f0387b44ea9ea"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云/数据局限.md",
+      "mode": "100644",
+      "sha": "0c9bf977bd95538597db12fa162722a832a1ab9a"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云/README.md",
+      "mode": "100644",
+      "sha": "ba4a0eb7e2beedb13bdd62e381171c233e70c923"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云/image(4).png",
+      "mode": "100644",
+      "sha": "b300b29897f28a6a4790dfb0d42a26ecfab1a9a0"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云/分析.md",
+      "mode": "100644",
+      "sha": "6f07195855100a444dd09be554d9fd1220f9f7c2"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云/基础数据.csv",
+      "mode": "100644",
+      "sha": "d7b9bc6fdcf2595af2153db0d24cbbd6b3188935"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云/数据局限.md",
+      "mode": "100644",
+      "sha": "fa0a9fe92e5107d235f10fb0152ef2f0e254ea00"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/README.md",
+      "mode": "100644",
+      "sha": "122361a0e83e320c747dce393352190dd43aa6cb"
+    },
+    {
+      "path": "02-信息图形类型案例/README.md",
+      "mode": "100644",
+      "sha": "bb53fb070be56e635a59ae7251e6d5f10780807e"
+    },
+    {
+      "path": "02-信息图形类型案例/基础数据字段字典.csv",
+      "mode": "100644",
+      "sha": "5b06fcad32630b91274804d43d576bafe4fa14d3"
+    },
+    {
+      "path": "02-信息图形类型案例/本批18例入库说明.md",
+      "mode": "100644",
+      "sha": "70bdd84f4f04aca4eb31f6680363962b61de9f06"
+    },
+    {
+      "path": "02-信息图形类型案例/案例分析模板.md",
+      "mode": "100644",
+      "sha": "be1ba315c9c1c0fc0b1c9bfa52de2dee7b856288"
+    },
+    {
+      "path": "02-信息图形类型案例/案例录入与知识回写规范.md",
+      "mode": "100644",
+      "sha": "cdf67cc484edd62895c266d912fe3b4a2c6eae14"
+    },
+    {
+      "path": "02-信息图形类型案例/案例索引.md",
+      "mode": "100644",
+      "sha": "c677349c51bad357bd3daa1433a2c34295f8f245"
+    },
+    {
+      "path": "03-ISOTYPE信息图/01-历史与文献/README.md",
+      "mode": "100644",
+      "sha": "51268895fbf3a364c4ea80d51f162f85af24c689"
+    },
+    {
+      "path": "03-ISOTYPE信息图/02-图符语言与视觉编码/README.md",
+      "mode": "100644",
+      "sha": "a43cffb08821c66ccb1ab14b5ca42724e21db76e"
+    },
+    {
+      "path": "03-ISOTYPE信息图/03-案例研究/README.md",
+      "mode": "100644",
+      "sha": "e338138508121460cd426911fda62bf5f61a866c"
+    },
+    {
+      "path": "03-ISOTYPE信息图/04-设计实践/README.md",
+      "mode": "100644",
+      "sha": "9f76471fe42ec5284a53e054141ca71e72ab4011"
+    },
+    {
+      "path": "03-ISOTYPE信息图/ISOTYPE-设计方法标签.md",
+      "mode": "100644",
+      "sha": "318f11f1cafa8550cf72d25a119132ed72c18856"
+    },
+    {
+      "path": "03-ISOTYPE信息图/README.md",
+      "mode": "100644",
+      "sha": "4a8db77c2a036c6f692c1736582a9ced5006b7de"
+    },
+    {
+      "path": "04-统计图形分析/01-图表选型与数据要求.md",
+      "mode": "100644",
+      "sha": "25f8f75ea74ec67ba8546da61c5ba8000faf28bf"
+    },
+    {
+      "path": "04-统计图形分析/README.md",
+      "mode": "100644",
+      "sha": "714d3e5c0f6ba56621759b6fd0bfbe387bfdb9f5"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/00-Gestalt概念与分类框架.md",
+      "mode": "100644",
+      "sha": "a9d23869627c122a79d8e4a1817a46efc2239017"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/01-规则库/README.md",
+      "mode": "100644",
+      "sha": "bf60a7b493fa53601b17c8c23647629116ba830a"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/README.md",
+      "mode": "100644",
+      "sha": "daa60b14757f6ffe0a727ca1f98a784d8c60ba93"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/03-跨原则对照实验/README.md",
+      "mode": "100644",
+      "sha": "b359f7982edd14cf9aad5eeb3c1c8c6402b67efa"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/04-设计实践经验汇编/README.md",
+      "mode": "100644",
+      "sha": "d501cca65cfc0cc6d21ba8e0b30ed7f4c8653646"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/05-参考文献/README.md",
+      "mode": "100644",
+      "sha": "856f75fe045aa8acc2dd35c92fe43af5936e012b"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/README.md",
+      "mode": "100644",
+      "sha": "f282bb36c178670a58cb7d01db72cfaaa8f3989a"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/00-系统总纲.md",
+      "mode": "100644",
+      "sha": "df4713aa894d03a03aed6fb43ea186a2119c0feb"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/01-视觉风格分析体系.md",
+      "mode": "100644",
+      "sha": "5a81a3575b7c682326e99a78837619b141ae6e39"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/02-风格基因提取体系.md",
+      "mode": "100644",
+      "sha": "423804a5c7c8e9507b66fd7268a5e1995cef229d"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/03-风格克隆与迁移体系.md",
+      "mode": "100644",
+      "sha": "a695d4d43910764e10df17b111d391714790c172"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/04-主题自适应体系.md",
+      "mode": "100644",
+      "sha": "738e484aafe50dfeef8f2f27ff533c4e67025c54"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/05-JSON提示词工程.md",
+      "mode": "100644",
+      "sha": "f4c4bbbb1326ebe5c16f9b911957cc6f1c1fe8bd"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/06-标准化风格资产库.md",
+      "mode": "100644",
+      "sha": "4d0d784e11437b28ceb2a762da23aaf335ea510f"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/07-风格一致性测试与验收.md",
+      "mode": "100644",
+      "sha": "bfc133f7f5136c30a3cd2d385cbc1831cfdc3ef6"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/08-系统工作流.md",
+      "mode": "100644",
+      "sha": "e9a4c8f5ef99f86ed666b62374dc7fd77fb172f9"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/09-AI智能体执行规范.md",
+      "mode": "100644",
+      "sha": "12be9059c15e205114451d9bb06f9861576142e1"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/README.md",
+      "mode": "100644",
+      "sha": "727305c64cdde1b4fb762a875d36daf0d099ff65"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/README.md",
+      "mode": "100644",
+      "sha": "2a5e32fce758fb6f3ea70cb339370c5492eb5acf"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/illustration/FGKL-STYLE-001/README.md",
+      "mode": "100644",
+      "sha": "ead4ebcd1ea510d075a4cf2582f36385ae45fec9"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/illustration/FGKL-STYLE-001/analysis.md",
+      "mode": "100644",
+      "sha": "f37c001ec02026d124c1a66246f22298269e9b48"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/illustration/FGKL-STYLE-001/prompts.md",
+      "mode": "100644",
+      "sha": "1862eb1209f04adb5a465fb2d92c48206b8a1b6a"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/illustration/FGKL-STYLE-001/style-card.json",
+      "mode": "100644",
+      "sha": "702bcf22a948fba8e0aa9e2f56d08ff1ac70e954"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/illustration/FGKL-STYLE-001/tests.md",
+      "mode": "100644",
+      "sha": "39d34033ab23cf3e3121bf2cdb144ff891038ce7"
+    },
+    {
+      "path": "07-信息轮盘测定/00-信息轮盘概念与评估体系.md",
+      "mode": "100644",
+      "sha": "cbb8ed09bcef19de9c75ac82696b7c100d2b0d9b"
+    },
+    {
+      "path": "07-信息轮盘测定/01-信息轮盘通用评分表.md",
+      "mode": "100644",
+      "sha": "5ebb33cf7ff744022ad18eeac2f76445682015bb"
+    },
+    {
+      "path": "07-信息轮盘测定/02-信息轮盘十二极五级判断标准.md",
+      "mode": "100644",
+      "sha": "e265184611a5915593db5b84b1e29d9f7e9dc4e0"
+    },
+    {
+      "path": "07-信息轮盘测定/03-轮盘测定与诊断记录模板.md",
+      "mode": "100644",
+      "sha": "5fdbdd9af7ad722d186d34c95cac87092d188c3f"
+    },
+    {
+      "path": "07-信息轮盘测定/04-信息轮盘人工评分表.csv",
+      "mode": "100644",
+      "sha": "1bc332e47bc1895b756390ae1722c68ab2c0b92c"
+    },
+    {
+      "path": "07-信息轮盘测定/README.md",
+      "mode": "100644",
+      "sha": "70b45b297e0e1546974e8e036d193dd01815471c"
+    },
+    {
+      "path": "08-视觉编码与设计系统/01-编码矩阵与设计规范.md",
+      "mode": "100644",
+      "sha": "069f68f196b8a3bc7171d0943696297eb3e42ce2"
+    },
+    {
+      "path": "08-视觉编码与设计系统/README.md",
+      "mode": "100644",
+      "sha": "53ffa8ebf170cbdcc00c2527de8da24e2c079030"
+    },
+    {
+      "path": "09-视觉叙事与隐喻架构/01-字段到隐喻.md",
+      "mode": "100644",
+      "sha": "578beb7689edb4dc47e2079f132d3229d9fcb590"
+    },
+    {
+      "path": "09-视觉叙事与隐喻架构/README.md",
+      "mode": "100644",
+      "sha": "d60e37911ee7cbb4385275051d84f34ea68aebb3"
+    },
+    {
+      "path": "99-信息图形设计项目/README.md",
+      "mode": "100644",
+      "sha": "ed4852b42a317f7369e00f2e284bb3939ecdd9ac"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/01-前期调研/README.md",
+      "mode": "100644",
+      "sha": "b5208792dc84d624cea9f8391d0839fc3c3b6c91"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/02-主题内容分析/README.md",
+      "mode": "100644",
+      "sha": "a1b163c29db5fde817ba8efc94e78cec67d461cb"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/03-数据搜集/01-公共数据集/README.md",
+      "mode": "100644",
+      "sha": "78759f147778c9afab9f0046785c645e55783b50"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/03-数据搜集/02-文本文献/README.md",
+      "mode": "100644",
+      "sha": "52683097f8bd2a459bfcef1450ab6ad084830afe"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/03-数据搜集/03-自建数据集/README.md",
+      "mode": "100644",
+      "sha": "244c38d985f181a07ecef9f817dedca700dc350d"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/03-数据搜集/README.md",
+      "mode": "100644",
+      "sha": "35e2849d6437ae1256446d83373dbc87ea4ed744"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/04-基础数据集构建/01-规范化数据表/README.md",
+      "mode": "100644",
+      "sha": "a93217c11d14d17250527258ac9398f0fa171dce"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/04-基础数据集构建/02-数据字典与溯源/README.md",
+      "mode": "100644",
+      "sha": "7786a16b3547fae7fe7d9a3201f420f13dd38dab"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/04-基础数据集构建/README.md",
+      "mode": "100644",
+      "sha": "31d7937226b71c23fd365877fa8c6b26262fa55c"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/05-叙事框架搭建/01-叙事命题与字段组合/README.md",
+      "mode": "100644",
+      "sha": "e56da42c71655c97e12ada72519cf3ae4b936c61"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/05-叙事框架搭建/02-信息组织与版式结构/README.md",
+      "mode": "100644",
+      "sha": "a70d0a6ed046be79dd4ab95193fe4197c883a0a3"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/05-叙事框架搭建/README.md",
+      "mode": "100644",
+      "sha": "5100e2a224c9033f02f93a8899fbf2be3be98183"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/06-视觉编码/01-视觉编码矩阵/README.md",
+      "mode": "100644",
+      "sha": "c7a9c0416d475265f1d05f8d0fe076d42dadb507"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/06-视觉编码/02-图形符号与统计图形/README.md",
+      "mode": "100644",
+      "sha": "28ebb9b24f0a8c6a1fe5a85f368c122bcdac62fa"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/06-视觉编码/03-视觉风格与设计实验/README.md",
+      "mode": "100644",
+      "sha": "233301bbc92a1bace29dd17120c3b9e932fa09c0"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/06-视觉编码/README.md",
+      "mode": "100644",
+      "sha": "8e6c88ae7293504a3fa4ed3e03b285be5970bc58"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/07-信息轮盘测试/README.md",
+      "mode": "100644",
+      "sha": "7eaba90380c9b1d5c2c4ed9d493ae98010ae4acd"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/08-设计实施/01-草图与低保真/README.md",
+      "mode": "100644",
+      "sha": "e7bf1302734471b413b73103e137b51ebcfaa2cf"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/08-设计实施/02-设计迭代/README.md",
+      "mode": "100644",
+      "sha": "cecbc5157d7d4903f1b41f6aae387108bcc5c870"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/08-设计实施/03-最终交付/README.md",
+      "mode": "100644",
+      "sha": "d22c435a4da24c1a81d49a16fac4bed80edfbe2f"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/08-设计实施/README.md",
+      "mode": "100644",
+      "sha": "141eae671556e36e98cab9602bff84967669cc3b"
+    },
+    {
+      "path": "99-信息图形设计项目/项目模板/README.md",
+      "mode": "100644",
+      "sha": "b2f91db8b557fbdc3fbf3f1b30367b423a093fe8"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "sha": "6c52b90293ce96c9e292aa6e76327f2d83bda160"
+    },
+    {
+      "path": "原图归档清单.md",
+      "mode": "100644",
+      "sha": "083ca34ad86811e71001bb0de033c35cafab42df"
+    }
+  ],
+  "protected_files": [
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对/1.4.jpg",
+      "mode": "100644",
+      "sha": "4b1a99ece279986643e4590fa28a8d70ed102c4a"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对/README.md",
+      "mode": "100644",
+      "sha": "cd55c9d24591b66605508262f19be8912fc248f7"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对/分析.md",
+      "mode": "100644",
+      "sha": "06d63560e4b5e8f96116d2344d7fd0c98ee3bb94"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对/基础数据.csv",
+      "mode": "100644",
+      "sha": "7af97b510192c9a410f5da4d2c3803fe3502e302"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-14-综合统计图表仪表盘/1.18.jpg",
+      "mode": "100644",
+      "sha": "36e0e786bd7cb8dcc6d520e9ed7b0234ffdaa12a"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-14-综合统计图表仪表盘/README.md",
+      "mode": "100644",
+      "sha": "18b840cb31e6ae28947f65ae335f48a9c560e710"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-14-综合统计图表仪表盘/分析.md",
+      "mode": "100644",
+      "sha": "cf16215003c37cf446af0345e4bd2604769b8d73"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-14-综合统计图表仪表盘/基础数据.csv",
+      "mode": "100644",
+      "sha": "5c85881e3e69da5eba7ac9ba6ea2aca266134552"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-18-咖啡知识图鉴/1.24.jpg",
+      "mode": "100644",
+      "sha": "86b9a9bb7a150f41b70261ce35f373930428f0f2"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-18-咖啡知识图鉴/README.md",
+      "mode": "100644",
+      "sha": "9b6ae2879de03eae6d95367b90dcc26b0bd9e844"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-18-咖啡知识图鉴/分析.md",
+      "mode": "100644",
+      "sha": "6c7a25d841686415c7743ffd175290d5a8908dcf"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-18-咖啡知识图鉴/基础数据.csv",
+      "mode": "100644",
+      "sha": "532e79f0be2e2f29e1c7d78169703036259cd6ba"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-21-当代茶文化与发展/2.20 2.jpg",
+      "mode": "100644",
+      "sha": "4900c04e8eea688a627cbd3f0aef6dda90821887"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-21-当代茶文化与发展/README.md",
+      "mode": "100644",
+      "sha": "134dcf2e4f4ae44f19a2450833058b6d2dd7acbd"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-21-当代茶文化与发展/分析.md",
+      "mode": "100644",
+      "sha": "b49a35bc39dbe551b33975b5b5dbc7bbc0147f54"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-21-当代茶文化与发展/基础数据.csv",
+      "mode": "100644",
+      "sha": "2fec01091fc88e42a8e4bce1461b1c7c5515a130"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-22-吸管与海洋环境/2.20 3.jpg",
+      "mode": "100644",
+      "sha": "0be2a91f6ccd3f2ba3b57f36d13fa96d5128b8d5"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-22-吸管与海洋环境/README.md",
+      "mode": "100644",
+      "sha": "cce54920f712d619f3ebaf9e86e8d22d7e3077d7"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-22-吸管与海洋环境/分析.md",
+      "mode": "100644",
+      "sha": "1b1c3e15fe083385057611777a316ca958d19af7"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-22-吸管与海洋环境/基础数据.csv",
+      "mode": "100644",
+      "sha": "cd2b60ef1f999f0f04b7ff3904f1e272251b00d6"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-23-鲸鱼保护信息图/2.20 4.jpg",
+      "mode": "100644",
+      "sha": "6d88f71f993e92e9cf0e4be1687f1341d7dd18fb"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-23-鲸鱼保护信息图/README.md",
+      "mode": "100644",
+      "sha": "e899941b465f92ded0aad310efee7cd154322811"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-23-鲸鱼保护信息图/分析.md",
+      "mode": "100644",
+      "sha": "f8d96e179fab3b5ee8d2dbf0a98ed98ee47c7755"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-23-鲸鱼保护信息图/基础数据.csv",
+      "mode": "100644",
+      "sha": "be1bc881a1cd83cc8c4726cc39d5d955dadb6f7c"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-25-越红酒知识与制作/2.25.jpg",
+      "mode": "100644",
+      "sha": "9af09e244a0db3dbd6580418825f12677717883f"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-25-越红酒知识与制作/README.md",
+      "mode": "100644",
+      "sha": "8d51aa849687867baa3e37dfeb2710395af41c18"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-25-越红酒知识与制作/分析.md",
+      "mode": "100644",
+      "sha": "7232a7a04c11d910c9c5b55ec3da26fe616299ec"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-25-越红酒知识与制作/基础数据.csv",
+      "mode": "100644",
+      "sha": "cefd54979a93f7357f2aea6b97d655b8ed25f298"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-32-肥皂洗手的力量/3.3.jpg",
+      "mode": "100644",
+      "sha": "82deb0cc67b330e70e6b0d13c1719cf14d6c8fe9"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-32-肥皂洗手的力量/README.md",
+      "mode": "100644",
+      "sha": "ca75c0e66ff1fe3fcec6a8103cee0e18b38fe971"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-32-肥皂洗手的力量/分析.md",
+      "mode": "100644",
+      "sha": "28669362625e02e8e4884fd3c59ea82f87bacdcc"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-32-肥皂洗手的力量/基础数据.csv",
+      "mode": "100644",
+      "sha": "2f1a50dd386578c3e5e2035fc62e4491b39a6f53"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-44-The-hunters-and-the-hunted-捕鲸者与鲸/3.19.jpg",
+      "mode": "100644",
+      "sha": "1d58216f9ecc063828492b47843576292e614d4e"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-44-The-hunters-and-the-hunted-捕鲸者与鲸/README.md",
+      "mode": "100644",
+      "sha": "bf9883c5f25f26d3e8c772e1dfb4f7aa94f487ed"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-44-The-hunters-and-the-hunted-捕鲸者与鲸/分析.md",
+      "mode": "100644",
+      "sha": "d00553ede9346d566bf795f38f25806206e6f1f6"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-44-The-hunters-and-the-hunted-捕鲸者与鲸/基础数据.csv",
+      "mode": "100644",
+      "sha": "7b70d2e504c7bef78896166a57618b2bfd00df37"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-49-全球气候变暖-Global-warming/4.23.jpg",
+      "mode": "100644",
+      "sha": "19ac3af5aa7d2ef94cd1e5054d6850a29f0b6329"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-49-全球气候变暖-Global-warming/README.md",
+      "mode": "100644",
+      "sha": "36e3e0c3669e109db9d6e755936f907c81e7914a"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-49-全球气候变暖-Global-warming/分析.md",
+      "mode": "100644",
+      "sha": "3f332b139a05f7db1a4b31945167108bad643bd4"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-49-全球气候变暖-Global-warming/基础数据.csv",
+      "mode": "100644",
+      "sha": "5fb965b5986b5d5320907020b12a361f29ff9fe4"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-51-Is-it-time-to-pull-the-plug-是否该拔掉插头/4.25.jpg",
+      "mode": "100644",
+      "sha": "a373097f28d1adf94c38bb4a01d5fc67528a5ec3"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-51-Is-it-time-to-pull-the-plug-是否该拔掉插头/README.md",
+      "mode": "100644",
+      "sha": "419bbe4f2a5af1ec9cc005560fd7403db4fefff3"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-51-Is-it-time-to-pull-the-plug-是否该拔掉插头/分析.md",
+      "mode": "100644",
+      "sha": "920df9650aef28f1f61e130ca04d72eeac40445c"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-51-Is-it-time-to-pull-the-plug-是否该拔掉插头/基础数据.csv",
+      "mode": "100644",
+      "sha": "d5823d55f1aba62e342e3c32c1a07fe30df6b0f0"
+    },
+    {
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/README.md",
+      "mode": "100644",
+      "sha": "fe91467a60ebdbb336d170cf6cb523dd277e6ea4"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-47-The-Hobbit-by-the-numbers-霍比特人数字图鉴/3.25.jpg",
+      "mode": "100644",
+      "sha": "34352531ed295feb96a3a3d04ce103d983d3683d"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-47-The-Hobbit-by-the-numbers-霍比特人数字图鉴/README.md",
+      "mode": "100644",
+      "sha": "70bfa4b37b2934b95701da348f28f3b709ed1d2c"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-47-The-Hobbit-by-the-numbers-霍比特人数字图鉴/分析.md",
+      "mode": "100644",
+      "sha": "05f6d9ee3485920fe429f7ddc9a57986de806b9c"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-47-The-Hobbit-by-the-numbers-霍比特人数字图鉴/基础数据.csv",
+      "mode": "100644",
+      "sha": "50965499d93167965845f7a227d1c37f6133ec2e"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-52-冠心病相关药材图鉴/4b16aecb00892018086bdfe61b142ef0.jpg",
+      "mode": "100644",
+      "sha": "de80f17fa5b7fe6ef1a29f1dc8191b4ef33ce018"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-52-冠心病相关药材图鉴/README.md",
+      "mode": "100644",
+      "sha": "00b7afcec6399063edb6f3d11a04b17cae023b13"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-52-冠心病相关药材图鉴/分析.md",
+      "mode": "100644",
+      "sha": "3b97ecf5a03155846e3f0b9188dad63e57a356dd"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-52-冠心病相关药材图鉴/基础数据.csv",
+      "mode": "100644",
+      "sha": "7b27ec59c720db29c1bb367eb4d4253ab340cd9e"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-57-你坐对了吗-久坐与坐姿健康/5.10.jpg",
+      "mode": "100644",
+      "sha": "337ae4c8e39273bc3625604f769c77995f8739a4"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-57-你坐对了吗-久坐与坐姿健康/README.md",
+      "mode": "100644",
+      "sha": "001d3954a407da9533332f744ec35847f0c1567a"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-57-你坐对了吗-久坐与坐姿健康/分析.md",
+      "mode": "100644",
+      "sha": "eacc50c47008bbab7656f10f6f85f351cd73e473"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-57-你坐对了吗-久坐与坐姿健康/基础数据.csv",
+      "mode": "100644",
+      "sha": "4cf5929739a6f9bf41c8d49efd0db329925fc834"
+    },
+    {
+      "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/README.md",
+      "mode": "100644",
+      "sha": "a42642af936816731b1c52bd1d0f3b21ec2105c8"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史/1.1.jpg",
+      "mode": "100644",
+      "sha": "778d4b4d0b3e065fc961944f7f24c05c45bd6d77"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史/README.md",
+      "mode": "100644",
+      "sha": "8d4a54be74e2149b1d24a1364303709cd299190f"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史/分析.md",
+      "mode": "100644",
+      "sha": "56dd142f05c20b64e80ca709d4b45496acedf84d"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史/基础数据.csv",
+      "mode": "100644",
+      "sha": "8867eef4f516dd0ae64fa8473925813340729e60"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史/1.2.jpg",
+      "mode": "100644",
+      "sha": "ff7b5e7753ac9d426a8eeaac4fc300c060520e29"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史/README.md",
+      "mode": "100644",
+      "sha": "c954b5448f3294e2010a51ccf5e2041e9a16bde9"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史/分析.md",
+      "mode": "100644",
+      "sha": "acd6cb5b11a75ba4bd435c6f24fbdb5c8cf623e6"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史/基础数据.csv",
+      "mode": "100644",
+      "sha": "7ced8286543e4d4b67bc511cdacd5e03b256d88d"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-09-香奈儿品牌发展历程/1.10.jpg",
+      "mode": "100644",
+      "sha": "1e675b10f649ae17e3467a121c37b0f30fd2b399"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-09-香奈儿品牌发展历程/README.md",
+      "mode": "100644",
+      "sha": "513f52cdf06226008811cffac47c0cf971ba24bf"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-09-香奈儿品牌发展历程/分析.md",
+      "mode": "100644",
+      "sha": "16303501ed02c60b71e78ab287b39b19e4399d21"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-09-香奈儿品牌发展历程/基础数据.csv",
+      "mode": "100644",
+      "sha": "9434c4645502ca668223c7e2ea5c798f002d7330"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-12-香港综合格斗发展根源/1.13.jpg",
+      "mode": "100644",
+      "sha": "f79204fd774a963419f2c40b81e9c7be720c8532"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-12-香港综合格斗发展根源/README.md",
+      "mode": "100644",
+      "sha": "3ace79fb05b47e802ae71702e827e5dca286f93c"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-12-香港综合格斗发展根源/分析.md",
+      "mode": "100644",
+      "sha": "2abf305920996c3ccefe70ea0a5c0c1ef7bfae3c"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-12-香港综合格斗发展根源/基础数据.csv",
+      "mode": "100644",
+      "sha": "26ad803049dada05cd7f59eac32dd6af0b38f8d7"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres/48689070e46426f2939214a35e9a9de0.jpg",
+      "mode": "100644",
+      "sha": "37150459de0ff083d81b16f5a5c48f2676220d67"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres/README.md",
+      "mode": "100644",
+      "sha": "09aaa781d202ea76f415a5d92571f15fb06eae7e"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres/分析.md",
+      "mode": "100644",
+      "sha": "69f74e251c69b1661319748451607ea31582fd68"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres/基础数据.csv",
+      "mode": "100644",
+      "sha": "71aee941e6559cc8899262e57737da2e9cc553d1"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres/数据字典.csv",
+      "mode": "100644",
+      "sha": "83dbf4a93ace82af90b9d1904a12455d660fd20c"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-41-130-a-os-de-la-dama-de-hierro-埃菲尔铁塔130年/3.12.jpg",
+      "mode": "100644",
+      "sha": "0625905b3de9fe8b08b57a5afba4207a9914e6ba"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-41-130-a-os-de-la-dama-de-hierro-埃菲尔铁塔130年/README.md",
+      "mode": "100644",
+      "sha": "11216a4a2c6441218cb0ebf938cef1c313aa5254"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-41-130-a-os-de-la-dama-de-hierro-埃菲尔铁塔130年/分析.md",
+      "mode": "100644",
+      "sha": "9fb84151d9d6e907b288f909a509b5cf1d94ab4c"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-41-130-a-os-de-la-dama-de-hierro-埃菲尔铁塔130年/基础数据.csv",
+      "mode": "100644",
+      "sha": "790f1804d93ec8f699acfdbb8b1ece7cf3ef26fc"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-54-Astronomy-of-the-Six-Dynasties-220-581-AD-in-Jinling-六朝金陵天文学/05b5d2e830e8495f0272f2db4fc9c22c.jpg",
+      "mode": "100644",
+      "sha": "90c070cba07ca0c7075ad4da2eaf3cc198b6db9f"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-54-Astronomy-of-the-Six-Dynasties-220-581-AD-in-Jinling-六朝金陵天文学/README.md",
+      "mode": "100644",
+      "sha": "43e1e858cced727e9ec1e4bdc506da68ddc7b689"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-54-Astronomy-of-the-Six-Dynasties-220-581-AD-in-Jinling-六朝金陵天文学/分析.md",
+      "mode": "100644",
+      "sha": "2fcf142be9b8a3dd1f3efdefae3db372d3f2a141"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-54-Astronomy-of-the-Six-Dynasties-220-581-AD-in-Jinling-六朝金陵天文学/基础数据.csv",
+      "mode": "100644",
+      "sha": "ad80f5235d1356baa341e5d6e4dc92eab75cfeaf"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/README.md",
+      "mode": "100644",
+      "sha": "96842a8ecac13a43cf3dc392631cc8bdc5841bbf"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-11-纸扎艺术制作技艺/1.12.jpg",
+      "mode": "100644",
+      "sha": "88abf735eca93a7fd3e745ca423aeca524d5f5c1"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-11-纸扎艺术制作技艺/README.md",
+      "mode": "100644",
+      "sha": "3ae15a274285e0d1cfa4f3a688c2106a0f06bc6d"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-11-纸扎艺术制作技艺/分析.md",
+      "mode": "100644",
+      "sha": "d3367b97eee18f6ad96d7213ab1c177ab84d22cf"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-11-纸扎艺术制作技艺/基础数据.csv",
+      "mode": "100644",
+      "sha": "adb1b1dffd8cc166d55b5d2bf80b3b621be6fba5"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-15-中国戏曲动作与角色知识图/1.19.jpg",
+      "mode": "100644",
+      "sha": "a3baf95935677e304e3bbaf9f461197e4a1902ca"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-15-中国戏曲动作与角色知识图/README.md",
+      "mode": "100644",
+      "sha": "e2abf0bdec1cd5570480ce7a9dde771401389b93"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-15-中国戏曲动作与角色知识图/分析.md",
+      "mode": "100644",
+      "sha": "063de7619ff8f1826febe55546dc95baf600cb0b"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-15-中国戏曲动作与角色知识图/基础数据.csv",
+      "mode": "100644",
+      "sha": "b9c0418cdc47d60e19669371494925e38ef032a3"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-26-桃花坞年画制作与文化/2.26.jpg",
+      "mode": "100644",
+      "sha": "2118f3b2b829e621b0e52f4a9e47770e84c66814"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-26-桃花坞年画制作与文化/README.md",
+      "mode": "100644",
+      "sha": "c794fbc9994cb81e59059546da9ff00d796096d7"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-26-桃花坞年画制作与文化/分析.md",
+      "mode": "100644",
+      "sha": "f4d5c7c16a8529cb311e5373c01ef16998d954ab"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-26-桃花坞年画制作与文化/基础数据.csv",
+      "mode": "100644",
+      "sha": "a9f703821e4fd3a1d20317e26c2b6b0a22fd2623"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-33-睡前活动与助眠/3.6.jpg",
+      "mode": "100644",
+      "sha": "b7d1b143fd919df58ca04d4f4cee673dafff66ae"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-33-睡前活动与助眠/README.md",
+      "mode": "100644",
+      "sha": "1ca7de7e32cd2ecdc1e8b80cf116f1f07fa2df08"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-33-睡前活动与助眠/分析.md",
+      "mode": "100644",
+      "sha": "ff151a4304ee19121f507acf7249786eab0fea98"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-33-睡前活动与助眠/基础数据.csv",
+      "mode": "100644",
+      "sha": "44a9aca5eeb1594bdeafb73a303cf90c8c3c41af"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-53-Fresh-Noodles-拉面知识与制作/4b38e194c1b680c2b1affc2ce9199c78.jpg",
+      "mode": "100644",
+      "sha": "35a220a434107ee6983ec251f81418bbe43759ee"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-53-Fresh-Noodles-拉面知识与制作/README.md",
+      "mode": "100644",
+      "sha": "dcee24ccf7b2bbf4f6e9096d2456b1d3eac0d57a"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-53-Fresh-Noodles-拉面知识与制作/分析.md",
+      "mode": "100644",
+      "sha": "35ccf0def43279a6854931c93a23f854b4d37635"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-53-Fresh-Noodles-拉面知识与制作/基础数据.csv",
+      "mode": "100644",
+      "sha": "9b9bf53f4e3e7c469e9a531ce6be78cd7d0ed620"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/README.md",
+      "mode": "100644",
+      "sha": "ff88ed717f27f53b82843d28c0361762bfe10201"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程/1.7.jpg",
+      "mode": "100644",
+      "sha": "267847f080857e94c091076f8d0aea510c7fcedb"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程/README.md",
+      "mode": "100644",
+      "sha": "b2f2a126955eaecf6046cce0ef53aad700469f88"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程/分析.md",
+      "mode": "100644",
+      "sha": "84086be3a5acf26bebb605f9bcc3ba91293d6381"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程/基础数据.csv",
+      "mode": "100644",
+      "sha": "d3e0497320024c9d884648938770dec920252b93"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-34-婚礼大小事/3.9.jpg",
+      "mode": "100644",
+      "sha": "5fc3dedc057c448a4d57b4a8722c7fd6c68d4cf2"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-34-婚礼大小事/README.md",
+      "mode": "100644",
+      "sha": "e944b32e58682200408cd60f46cd237714b3cfd5"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-34-婚礼大小事/分析.md",
+      "mode": "100644",
+      "sha": "1258137e0a41e1f7a7467ab1ad35ad0f38d13787"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-34-婚礼大小事/基础数据.csv",
+      "mode": "100644",
+      "sha": "d5e68df1a1355eea6ae9d79447f191be2fe3ec76"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-42-Cracking-the-enigma-兵马俑制作与复原过程/3.16.jpg",
+      "mode": "100644",
+      "sha": "eddd5e28609f4a2db5ca00a098f415b9ecfa925d"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-42-Cracking-the-enigma-兵马俑制作与复原过程/README.md",
+      "mode": "100644",
+      "sha": "a39b6d85ff7d028e4a3e570bc774f26da92b332f"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-42-Cracking-the-enigma-兵马俑制作与复原过程/分析.md",
+      "mode": "100644",
+      "sha": "95f7dbfcd21eb14abfd9c2ab71096dbaf5934354"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-42-Cracking-the-enigma-兵马俑制作与复原过程/基础数据.csv",
+      "mode": "100644",
+      "sha": "841c5abefdad1e7dba657f48f5fc43f2d075379f"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-46-Platform-360-协作平台工作流程/3.24.jpg",
+      "mode": "100644",
+      "sha": "6e49a8ebafe02ce45f37811ed4308518580e6ec7"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-46-Platform-360-协作平台工作流程/README.md",
+      "mode": "100644",
+      "sha": "ee60eefde64a599560b57aa7fcd06686780b95b9"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-46-Platform-360-协作平台工作流程/分析.md",
+      "mode": "100644",
+      "sha": "36401277fa58b0e26de4eb4c08b8d242838233a7"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-46-Platform-360-协作平台工作流程/基础数据.csv",
+      "mode": "100644",
+      "sha": "d1d68ec8df2fbc6343b479892430a78893578551"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-56-Future-Food-2040-未来植物肉生产/5.7.jpg",
+      "mode": "100644",
+      "sha": "bc5b57ec13dd2342e2dcd62c2628a39d29da0874"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-56-Future-Food-2040-未来植物肉生产/README.md",
+      "mode": "100644",
+      "sha": "b4ec3504cc6c1db53adf460074a21cdf99a16095"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-56-Future-Food-2040-未来植物肉生产/分析.md",
+      "mode": "100644",
+      "sha": "76f15c7c016c10ce813be226b95a1fb7cd5a7111"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-56-Future-Food-2040-未来植物肉生产/基础数据.csv",
+      "mode": "100644",
+      "sha": "e71191abd1b218dcb867a0bb8bfda72a07c0cec7"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/README.md",
+      "mode": "100644",
+      "sha": "6942af22c6ac90ba3271409bb374a55ffe3ab541"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-13-交通枢纽空间案例比较/1.15.jpg",
+      "mode": "100644",
+      "sha": "7a64112890df0dee8f141af2824967d85ac66ddd"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-13-交通枢纽空间案例比较/README.md",
+      "mode": "100644",
+      "sha": "e9ca19454e8dc07e7a5f8660f9913a22d7ec2e68"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-13-交通枢纽空间案例比较/分析.md",
+      "mode": "100644",
+      "sha": "a6f2d4d3c1afeb2a8caf53386621eebca95cfee4"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-13-交通枢纽空间案例比较/基础数据.csv",
+      "mode": "100644",
+      "sha": "9689ed49d3ce0d987bb2d0f3974cdbce2eff79f7"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-16-泰米尔纳德邦女性社会状况/1.20.jpg",
+      "mode": "100644",
+      "sha": "aa753a4bea7a4902aafae2a6c7c2d0dc553237b6"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-16-泰米尔纳德邦女性社会状况/README.md",
+      "mode": "100644",
+      "sha": "1fc9949ac41b1a1dd43d6f9228606c3b2151e7d3"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-16-泰米尔纳德邦女性社会状况/分析.md",
+      "mode": "100644",
+      "sha": "e312d7e4488f0912ec2131ce3bfd65bc0c2bc1f6"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-16-泰米尔纳德邦女性社会状况/基础数据.csv",
+      "mode": "100644",
+      "sha": "401cdce2adb95d30fa2dde2f23cdd6b697dc70d2"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/README.md",
+      "mode": "100644",
+      "sha": "ab785cacb84fda0515df022670004b076021e6b4"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化/1.6.jpg",
+      "mode": "100644",
+      "sha": "12d2805d8d383f471ffa9b66e23c17cfcadd00ef"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化/README.md",
+      "mode": "100644",
+      "sha": "96af9905136823a27a249571815330c45c3780f4"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化/分析.md",
+      "mode": "100644",
+      "sha": "dab0f08889775f86272bb56ff9dc58269ff45559"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化/基础数据.csv",
+      "mode": "100644",
+      "sha": "40f819d2cc6d66327549a6d6a87880fb1e386218"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-08-中国传统民居地域类型/1.9.jpg",
+      "mode": "100644",
+      "sha": "1e8086a72aca9ff4377aae1636bdf3a59930f7ef"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-08-中国传统民居地域类型/README.md",
+      "mode": "100644",
+      "sha": "fa3cdf0a5c5c3e8c2339910c033d0b4c98714985"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-08-中国传统民居地域类型/分析.md",
+      "mode": "100644",
+      "sha": "db5c2f43646f6d5e0896ab9deefc4c7211892f00"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-08-中国传统民居地域类型/基础数据.csv",
+      "mode": "100644",
+      "sha": "3dfa703b42d9a87ac644919897b2b4fea35579dd"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-19-象牙贸易与偷猎/1.25.jpg",
+      "mode": "100644",
+      "sha": "e485b37b154e578c0631e96bbaa1c7158d5db37f"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-19-象牙贸易与偷猎/README.md",
+      "mode": "100644",
+      "sha": "945df0fcda003226901ef7b59b3e754627fd49d8"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-19-象牙贸易与偷猎/分析.md",
+      "mode": "100644",
+      "sha": "c4cdede1fc1327eb352082b1b2bc85472df9d54f"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-19-象牙贸易与偷猎/基础数据.csv",
+      "mode": "100644",
+      "sha": "0906f6b0f0e03e24a6814b33acc9a9899a2b1d9f"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-20-印度巨型雕像/2.20.jpg",
+      "mode": "100644",
+      "sha": "65d544baf4ba4257175a9ae99c0eccae2d61b8c2"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-20-印度巨型雕像/README.md",
+      "mode": "100644",
+      "sha": "59ba082201841a7144d7e54787201f2ebb87485a"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-20-印度巨型雕像/分析.md",
+      "mode": "100644",
+      "sha": "c82a9894542ccd18c3b038db3aa5a251f648b0f8"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-20-印度巨型雕像/基础数据.csv",
+      "mode": "100644",
+      "sha": "299d3f3caadd32152fc751d10ac579a47dafb8f5"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-24-墨西哥美洲豹保护/2.24.jpg",
+      "mode": "100644",
+      "sha": "02b15921c0677859771082fca74f49e210ce83ba"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-24-墨西哥美洲豹保护/README.md",
+      "mode": "100644",
+      "sha": "7e474525c847d08ce98ab913f87767bcaffd1a44"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-24-墨西哥美洲豹保护/分析.md",
+      "mode": "100644",
+      "sha": "5ad91f9b080c5bde4cad9da6c9a99d3ee5c3b47b"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-24-墨西哥美洲豹保护/基础数据.csv",
+      "mode": "100644",
+      "sha": "b1342d101c1ebbe349a7fe77a575c03a6329b0c4"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/02-图像元数据.csv",
+      "mode": "100644",
+      "sha": "c7663aec59f79e1ac95b9ea880eb67cffad2a83b"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/03-基础视觉元素.csv",
+      "mode": "100644",
+      "sha": "9401d96c3f5579f4e7114559e13751e6bec23d24"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/04-属性字段字典.csv",
+      "mode": "100644",
+      "sha": "d39de0d1d0a495c392b7d09b0b4d0ce8577f9ee4"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/05-分类与标签.csv",
+      "mode": "100644",
+      "sha": "8d925f729df9dfc5649867772592504dae330cda"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/06-编码映射.csv",
+      "mode": "100644",
+      "sha": "44301d529381fb15cedda2ae9ae07d1578e77470"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/07-制作流程.csv",
+      "mode": "100644",
+      "sha": "0be729f217e4b5982be5975daee3a5ae42bd5575"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/08-数据限制.csv",
+      "mode": "100644",
+      "sha": "0b9d6d81f8685f9f9e29b3cf557b111b3e88ccea"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/README.md",
+      "mode": "100644",
+      "sha": "4a3e338451fd02ce01263991fc7f64490897936c"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/a2121f9ef7dae652b65823a8aba9d900.jpg",
+      "mode": "100644",
+      "sha": "892606113cca51c8b572281d69b37e4907e62381"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/分析.md",
+      "mode": "100644",
+      "sha": "a60962d22b1d5206f96ef8060404125a1e7e8054"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/可视化拆解.xlsx",
+      "mode": "100644",
+      "sha": "ebed5f3d2d2ede0d753874f48cbc7a1c688a9842"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/基础数据.csv",
+      "mode": "100644",
+      "sha": "3051b78c08af10ec08044581cac0dd056668c604"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/数据字典.csv",
+      "mode": "100644",
+      "sha": "91b0520bab8beb5ac58f13cd04e4afc073d0d2a1"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500/数据局限.md",
+      "mode": "100644",
+      "sha": "3d39f74dd82bd16c9301d554eb5addf186a24200"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-58-Environmental-Collaboration-Office-密尔沃基环保协作办公室/5.16.jpg",
+      "mode": "100644",
+      "sha": "e786907217cb4e0fe180dd73ed54b8bfa6d56747"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-58-Environmental-Collaboration-Office-密尔沃基环保协作办公室/README.md",
+      "mode": "100644",
+      "sha": "f9fa45e986354b24eda669a0a1fdd1f8c920720a"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-58-Environmental-Collaboration-Office-密尔沃基环保协作办公室/分析.md",
+      "mode": "100644",
+      "sha": "28d5823a00d77f8e5320796e9ed04264c25e539b"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-58-Environmental-Collaboration-Office-密尔沃基环保协作办公室/基础数据.csv",
+      "mode": "100644",
+      "sha": "717b9a2ca6c0d5208c7abae17ef02d65c9ffeb34"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/README.md",
+      "mode": "100644",
+      "sha": "77fc2752b43f28215d5414e49a3ba81e25c23223"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-07-图坦卡蒙陵墓发现与文物/1.8.jpg",
+      "mode": "100644",
+      "sha": "505c8d5d0e5f52b6e08584a33291220da58cca74"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-07-图坦卡蒙陵墓发现与文物/README.md",
+      "mode": "100644",
+      "sha": "60d2347ab69b0943d9b2e58b90b3913878f7f652"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-07-图坦卡蒙陵墓发现与文物/分析.md",
+      "mode": "100644",
+      "sha": "306c336df52ccb9a2a2539177f07f99c95302ef3"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-07-图坦卡蒙陵墓发现与文物/基础数据.csv",
+      "mode": "100644",
+      "sha": "c9526587f6e8a080da1454be52f157a06936591d"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-59-PPT-S29-I1/README.md",
+      "mode": "100644",
+      "sha": "494c77b3c137cc1aaa612a16f4a8b9aa68688d4a"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-59-PPT-S29-I1/slide29_image1.jpg",
+      "mode": "100644",
+      "sha": "ed2cd87291b15b384ba337f6e20e99848c62068a"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-59-PPT-S29-I1/分析.md",
+      "mode": "100644",
+      "sha": "e8e003e8f8e9bcbdacb58d14cd81bdd0b25e8125"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-59-PPT-S29-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "a0ebc4d9cf5b176d7b852cd82ce1e18f4f6e1c3d"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-60-PPT-S29-I2/README.md",
+      "mode": "100644",
+      "sha": "5d75ba371f8f105ef6f991a2774bfbcd89bfad14"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-60-PPT-S29-I2/slide29_image2.jpg",
+      "mode": "100644",
+      "sha": "6a740eff2b14636d0f9e70b2e4855c78929305fa"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-60-PPT-S29-I2/分析.md",
+      "mode": "100644",
+      "sha": "7614c2b47220dc77f35dab03d4230ede24aed316"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-60-PPT-S29-I2/基础数据.csv",
+      "mode": "100644",
+      "sha": "f4ad46d6330b377ade03bcfb642c925aa7720d0d"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/README.md",
+      "mode": "100644",
+      "sha": "346a02342a0a649a9e7303b7409ff24949a8f66c"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-61-PPT-S06-I1/README.md",
+      "mode": "100644",
+      "sha": "bb2236a2480e44c513f38f4d4b59013532547f37"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-61-PPT-S06-I1/slide06_image1.jpg",
+      "mode": "100644",
+      "sha": "6d128738c90698b2c9e9eb50d56b68a518309f69"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-61-PPT-S06-I1/分析.md",
+      "mode": "100644",
+      "sha": "4ab6938df955d920419bda4084bc431ebe65cf1e"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-61-PPT-S06-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "499b46c05c08b61ae4a4a27700af79e8ba7bb166"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-62-PPT-S07-I0/README.md",
+      "mode": "100644",
+      "sha": "f0295351a28314608359a12723f3f4ff3ce01bf8"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-62-PPT-S07-I0/slide07_image0.jpg",
+      "mode": "100644",
+      "sha": "3fc064284d21c2132a650ea9baaaff36c5be92eb"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-62-PPT-S07-I0/分析.md",
+      "mode": "100644",
+      "sha": "28eca62c3b165839a660e058df3c869f9fe06e37"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-62-PPT-S07-I0/基础数据.csv",
+      "mode": "100644",
+      "sha": "045c8f3b1630989e9be76d5a5eb5b031d94a63c5"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/README.md",
+      "mode": "100644",
+      "sha": "8a30a36fa7e4594846981429aae9f940005bb012"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-63-PPT-S31-I1/README.md",
+      "mode": "100644",
+      "sha": "8816690af4ff8431553960e7f43ccb169d60fe1a"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-63-PPT-S31-I1/slide31_image1.png",
+      "mode": "100644",
+      "sha": "a800eeeac7c77ff2ae968812f81359a698b4173a"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-63-PPT-S31-I1/分析.md",
+      "mode": "100644",
+      "sha": "97732b370db99b31ebd9d8582930e7ee59d617e7"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-63-PPT-S31-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "8d5a2032bef2681f20f321fc2b87d3f2bd7667dc"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-64-PPT-S31-I2/README.md",
+      "mode": "100644",
+      "sha": "601e9e053e47ab472b03490e4bbb33da3d6b27ac"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-64-PPT-S31-I2/slide31_image2.jpg",
+      "mode": "100644",
+      "sha": "2b2786bac59ff317e20f5a4553e8b45b79d22e9a"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-64-PPT-S31-I2/分析.md",
+      "mode": "100644",
+      "sha": "8bd7673065a402e3b5ca141a6c0adef93d1baec9"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-64-PPT-S31-I2/基础数据.csv",
+      "mode": "100644",
+      "sha": "46de881680438c5d0ea02b91744b34f8132546e8"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/README.md",
+      "mode": "100644",
+      "sha": "137ac7599610624329bd328deeeef58561cd3dfd"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-65-PPT-S23-I1/README.md",
+      "mode": "100644",
+      "sha": "bd1e7f58c2afb8b255921ef3f3092b39902e694f"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-65-PPT-S23-I1/slide23_image1.jpg",
+      "mode": "100644",
+      "sha": "b7ba0e17086ef4a4cb749a8fabb6ef65ae9f5b62"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-65-PPT-S23-I1/分析.md",
+      "mode": "100644",
+      "sha": "c78953f3162604e7039658cffe808496bf0f2a00"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-65-PPT-S23-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "f8e44392fa2aa030b40190604258bf543c52fd5c"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-66-PPT-S32-I2/README.md",
+      "mode": "100644",
+      "sha": "07e6ac736c172b6512f9dd2b8a070d9294d2a896"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-66-PPT-S32-I2/slide32_image2.jpg",
+      "mode": "100644",
+      "sha": "361c086c3d9b78d09214000d9bb18334849d9e37"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-66-PPT-S32-I2/分析.md",
+      "mode": "100644",
+      "sha": "409b635777e6f4a0b1b8e8910005ad6a20b89490"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-66-PPT-S32-I2/基础数据.csv",
+      "mode": "100644",
+      "sha": "9c6e7e213b000a5511959eea8bf4cc1b8695fa7a"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/README.md",
+      "mode": "100644",
+      "sha": "aefcd26aa271cbdfce0aa8f8efe14ba7ae857caa"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-10-老虎解剖、种群与保护信息/1.11.jpg",
+      "mode": "100644",
+      "sha": "c2d68f338ff4cd26af8888f7a464e690483f4d98"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-10-老虎解剖、种群与保护信息/README.md",
+      "mode": "100644",
+      "sha": "bb1f2d01e4d79c2e3fc0aa2ae6baf0dc6d40200f"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-10-老虎解剖、种群与保护信息/分析.md",
+      "mode": "100644",
+      "sha": "6bf4041a50fd0ae5cd187b46eed024a0879b749b"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-10-老虎解剖、种群与保护信息/基础数据.csv",
+      "mode": "100644",
+      "sha": "b50335a71ea8871ed8f1042a3ba72df72d7e4d59"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-27-睡眠结构与睡眠障碍/2.27.jpg",
+      "mode": "100644",
+      "sha": "6bced097168f5ced42c40042b757056b3586bd99"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-27-睡眠结构与睡眠障碍/README.md",
+      "mode": "100644",
+      "sha": "f6db3f692962509bbbd458dcf1e69ba85a8d141e"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-27-睡眠结构与睡眠障碍/分析.md",
+      "mode": "100644",
+      "sha": "3db373740bc8245b4599ba8fa69e2cd244e1d1db"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-27-睡眠结构与睡眠障碍/基础数据.csv",
+      "mode": "100644",
+      "sha": "31c1dafe7d2cd857b8cd75df7a6f93d5e9a1c11e"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-30-冬季登山安全装备/3.1.jpg",
+      "mode": "100644",
+      "sha": "73308b6e625eb9e9506747fff0c54f899a7cf3ff"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-30-冬季登山安全装备/README.md",
+      "mode": "100644",
+      "sha": "d0f3bb31e03fbac89608a8a0330f23bf6957496f"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-30-冬季登山安全装备/分析.md",
+      "mode": "100644",
+      "sha": "6a0040b0c07f9216713ff9f3c4ae605341868569"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-30-冬季登山安全装备/基础数据.csv",
+      "mode": "100644",
+      "sha": "b7d42fcfbc6cf6355dec73c3077960d2403a90ec"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-35-大教堂建筑结构/3.10.jpg",
+      "mode": "100644",
+      "sha": "7a1b9cf93bbc47137683e14c94de0f6fdc59bbab"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-35-大教堂建筑结构/README.md",
+      "mode": "100644",
+      "sha": "d0bcc6b7705830e02c2860f62cd5f8b73606b522"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-35-大教堂建筑结构/分析.md",
+      "mode": "100644",
+      "sha": "887c501855e462ab62d66f19dcf7dfa37f59fa9a"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-35-大教堂建筑结构/基础数据.csv",
+      "mode": "100644",
+      "sha": "aba5bb976bb1bee2f6144fa2300caf8790351819"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-43-泰国寺庙建筑结构与历史/3.18.jpg",
+      "mode": "100644",
+      "sha": "9dbb627a5e6a51ba0d7b534300b5a38ea77252cd"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-43-泰国寺庙建筑结构与历史/README.md",
+      "mode": "100644",
+      "sha": "87bcf8bee55c705bf4a0f978b67efe72ae95388e"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-43-泰国寺庙建筑结构与历史/分析.md",
+      "mode": "100644",
+      "sha": "e887426ea5de5df37b8d8cec77eaff56701498bd"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-43-泰国寺庙建筑结构与历史/基础数据.csv",
+      "mode": "100644",
+      "sha": "0f370cc0d00bdfb9e3d079808feb6b41f1ca4835"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-低头看手机的身体影响/3.26.jpg",
+      "mode": "100644",
+      "sha": "bc11c14dbd4f1843ae9171a7cc3430e0fc7093c7"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-低头看手机的身体影响/README.md",
+      "mode": "100644",
+      "sha": "48a4019290e28c0f460dd6e21a2ecc56dbc1fe6c"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-低头看手机的身体影响/分析.md",
+      "mode": "100644",
+      "sha": "75fb547c4785908781b74882a950688456bf3469"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-低头看手机的身体影响/基础数据.csv",
+      "mode": "100644",
+      "sha": "47bcba545ac79bb633f66f5d2cc40a9bcbf36629"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-50-妙方止咳-Prescription-of-relieving-cough/4.25 1.jpg",
+      "mode": "100644",
+      "sha": "17e1a0c80a736a007d8fc3e9a93b012b3b174bed"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-50-妙方止咳-Prescription-of-relieving-cough/README.md",
+      "mode": "100644",
+      "sha": "b2651d0eccc58c90a6be4c7465381fab9c9ce72b"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-50-妙方止咳-Prescription-of-relieving-cough/分析.md",
+      "mode": "100644",
+      "sha": "0fa0d73887785f7a0731071d59c08dd72318e279"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-50-妙方止咳-Prescription-of-relieving-cough/基础数据.csv",
+      "mode": "100644",
+      "sha": "8bac2eee04efcb35fb15716e64ba49bda729d021"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-55-Personalized-Medicine-个性化医疗/5.6.jpg",
+      "mode": "100644",
+      "sha": "1109ea7fc7d929f59ff48c728b25c62198013f36"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-55-Personalized-Medicine-个性化医疗/README.md",
+      "mode": "100644",
+      "sha": "6eeecc920e203e8fc462f539f2fa7fbc91ffbc5a"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-55-Personalized-Medicine-个性化医疗/分析.md",
+      "mode": "100644",
+      "sha": "46c090635aad6d328553c0df6c2f18f72e1e408c"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-55-Personalized-Medicine-个性化医疗/基础数据.csv",
+      "mode": "100644",
+      "sha": "c556fd79b55ace6ea4594cc9bac13dfee851656c"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/README.md",
+      "mode": "100644",
+      "sha": "86f7041d292e6ebe44d54b110f8dc6aeb6c2b81f"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-67-PPT-S34-I1/README.md",
+      "mode": "100644",
+      "sha": "014702e57770c47f9d88baf4f6673519bd3748e4"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-67-PPT-S34-I1/slide34_image1.jpg",
+      "mode": "100644",
+      "sha": "7c6b392da87bf565d0a1b05dcd574d32ac64bdd0"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-67-PPT-S34-I1/分析.md",
+      "mode": "100644",
+      "sha": "8538a0c8a9a7dd865b822e53e1aaf692a94c969e"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-67-PPT-S34-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "2f2d138c191349e144e284de31a997ee37b9dc1e"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-68-PPT-S34-I2/README.md",
+      "mode": "100644",
+      "sha": "9960a755cc9fc49723bc8f1bf9a46afa46532b01"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-68-PPT-S34-I2/slide34_image2.jpg",
+      "mode": "100644",
+      "sha": "ba490d3c88169ac9f774cded87db04c16488c030"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-68-PPT-S34-I2/分析.md",
+      "mode": "100644",
+      "sha": "ca2894a44f1ff9b1eb9628ada8cadecfeac492c2"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-68-PPT-S34-I2/基础数据.csv",
+      "mode": "100644",
+      "sha": "2eeee8e1ee9f74385acaed1526c6821a5e056e58"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/README.md",
+      "mode": "100644",
+      "sha": "130387460905545df68d9409bc397bf5759e2c42"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-69-PPT-S35-I0/README.md",
+      "mode": "100644",
+      "sha": "715b119e6e71fafa969ef7f4808389ad3597527a"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-69-PPT-S35-I0/slide35_image0.jpg",
+      "mode": "100644",
+      "sha": "e6d69e4eca3123e7dcca837a41f4bb35c974d3d3"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-69-PPT-S35-I0/分析.md",
+      "mode": "100644",
+      "sha": "734f6d680abad5d61263d8cb744caea0a70aed71"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-69-PPT-S35-I0/基础数据.csv",
+      "mode": "100644",
+      "sha": "7055be4c63087aceec22ab8061f93dfe6d7330cd"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-70-PPT-S35-I1/README.md",
+      "mode": "100644",
+      "sha": "e35d724eebb704eceddc3ffda9dc24b3916b8953"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-70-PPT-S35-I1/slide35_image1.jpg",
+      "mode": "100644",
+      "sha": "1e45a033addc8255431d03dc0d987fdd0646221d"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-70-PPT-S35-I1/分析.md",
+      "mode": "100644",
+      "sha": "38e1d41b3f0940b66df5317d514a6d2b64342987"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-70-PPT-S35-I1/基础数据.csv",
+      "mode": "100644",
+      "sha": "436cc521106cfdb92145ad2bb6947bbd1f6744db"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/README.md",
+      "mode": "100644",
+      "sha": "7432774c1574329b651c3816a5e36dafce8be52e"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代/1.3.jpg",
+      "mode": "100644",
+      "sha": "72e1626de99c2d6ee2bc3aab9c1744381cd585de"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代/README.md",
+      "mode": "100644",
+      "sha": "b267c3fe423389c4eb8049536ce1b0a9cdbbd472"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代/分析.md",
+      "mode": "100644",
+      "sha": "19f0a26800393adf7da46098818ae93b0d03117d"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代/基础数据.csv",
+      "mode": "100644",
+      "sha": "48d9870a0762ec28bc571e9b0f3288ca5ca51210"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代/数据字典.csv",
+      "mode": "100644",
+      "sha": "0628618cd79278bee0ff5ae3f831271c65bc18e0"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-28-红菊苣生产与供应链/2.28.jpg",
+      "mode": "100644",
+      "sha": "83ca956b5e1a4ac033997cf30f5f8e51c0ea2c4a"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-28-红菊苣生产与供应链/README.md",
+      "mode": "100644",
+      "sha": "eebed19c24be46a8e305b937431c54839406d519"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-28-红菊苣生产与供应链/分析.md",
+      "mode": "100644",
+      "sha": "5a065736db920598455cf0d907cb0181a1a00473"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-28-红菊苣生产与供应链/基础数据.csv",
+      "mode": "100644",
+      "sha": "96b518424ecc8ccf8e2c51fbc62425c72f5904d5"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-36-北京中轴线历史演变/3.11.jpg",
+      "mode": "100644",
+      "sha": "44fbf047dc366c81fc8ce77723dbb88f0f6d7f16"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-36-北京中轴线历史演变/README.md",
+      "mode": "100644",
+      "sha": "3bb199db18de703705e98fb79ffdea01496f4c6e"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-36-北京中轴线历史演变/分析.md",
+      "mode": "100644",
+      "sha": "490c791baf9f21f41233b1c81fc5c325bc93da26"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-36-北京中轴线历史演变/基础数据.csv",
+      "mode": "100644",
+      "sha": "8232edeaf2c920544acfa1a17a68dbca5a2397e0"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-45-金庸武侠作品与人物信息图/3.21.jpg",
+      "mode": "100644",
+      "sha": "e6446874abf70d88edc786122c78929a5f760585"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-45-金庸武侠作品与人物信息图/README.md",
+      "mode": "100644",
+      "sha": "ce40c9b85b3cfb1683a7da9093e03f77b9c1a642"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-45-金庸武侠作品与人物信息图/分析.md",
+      "mode": "100644",
+      "sha": "9a27b02c9b80f2b9e163c1e039ce326126404dc5"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-45-金庸武侠作品与人物信息图/基础数据.csv",
+      "mode": "100644",
+      "sha": "5b7e79b4bab1acd86d6efce37b040ce6c073dba6"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/README.md",
+      "mode": "100644",
+      "sha": "3f749f55d672426272d0b2e3f82c15a495f5aee8"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-17-现代肉鸡产业链三维信息图/1.22.jpg",
+      "mode": "100644",
+      "sha": "8fda8b534fe4a9164579e8b847183a67b463ff82"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-17-现代肉鸡产业链三维信息图/README.md",
+      "mode": "100644",
+      "sha": "4452d666a6e059120b765737e1df07c42bd79207"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-17-现代肉鸡产业链三维信息图/分析.md",
+      "mode": "100644",
+      "sha": "99141f15e00e28806259faaae66eeaad529439ae"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-17-现代肉鸡产业链三维信息图/基础数据.csv",
+      "mode": "100644",
+      "sha": "a9afe8a4a8ba640e42e0e236dfc34d4eff2b6760"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-29-疫情期间健身图鉴/2.29.jpg",
+      "mode": "100644",
+      "sha": "31f79f74de3db03f4ea9e87fb3e9e091e9be384f"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-29-疫情期间健身图鉴/README.md",
+      "mode": "100644",
+      "sha": "97888397f79d61a59736533aa26c3c166fb4e461"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-29-疫情期间健身图鉴/分析.md",
+      "mode": "100644",
+      "sha": "73e80483bc05ad4ffb7724708b25f157eab093b8"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-29-疫情期间健身图鉴/基础数据.csv",
+      "mode": "100644",
+      "sha": "570fa377bd2f2fd8448960bf763237756ecc68c5"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/README.md",
+      "mode": "100644",
+      "sha": "7caad7eb52a2377900084417718183b9e49da1ae"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云/README.md",
+      "mode": "100644",
+      "sha": "6dba42a958934814ac62117613aa081394952b92"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云/image(3).png",
+      "mode": "100644",
+      "sha": "440994ad32d36ffdfc0e33acf00bbef4f2e7d60d"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云/分析.md",
+      "mode": "100644",
+      "sha": "e3de26b48b8ff427121b06c0007b15036e1b15d2"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云/基础数据.csv",
+      "mode": "100644",
+      "sha": "5454ff71c2e667600b5d21f4980f0387b44ea9ea"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云/数据局限.md",
+      "mode": "100644",
+      "sha": "0c9bf977bd95538597db12fa162722a832a1ab9a"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云/README.md",
+      "mode": "100644",
+      "sha": "ba4a0eb7e2beedb13bdd62e381171c233e70c923"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云/image(4).png",
+      "mode": "100644",
+      "sha": "b300b29897f28a6a4790dfb0d42a26ecfab1a9a0"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云/分析.md",
+      "mode": "100644",
+      "sha": "6f07195855100a444dd09be554d9fd1220f9f7c2"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云/基础数据.csv",
+      "mode": "100644",
+      "sha": "d7b9bc6fdcf2595af2153db0d24cbbd6b3188935"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云/数据局限.md",
+      "mode": "100644",
+      "sha": "fa0a9fe92e5107d235f10fb0152ef2f0e254ea00"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/README.md",
+      "mode": "100644",
+      "sha": "122361a0e83e320c747dce393352190dd43aa6cb"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/README.md",
+      "mode": "100644",
+      "sha": "2a5e32fce758fb6f3ea70cb339370c5492eb5acf"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/illustration/FGKL-STYLE-001/README.md",
+      "mode": "100644",
+      "sha": "ead4ebcd1ea510d075a4cf2582f36385ae45fec9"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/illustration/FGKL-STYLE-001/analysis.md",
+      "mode": "100644",
+      "sha": "f37c001ec02026d124c1a66246f22298269e9b48"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/illustration/FGKL-STYLE-001/prompts.md",
+      "mode": "100644",
+      "sha": "1862eb1209f04adb5a465fb2d92c48206b8a1b6a"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/illustration/FGKL-STYLE-001/style-card.json",
+      "mode": "100644",
+      "sha": "702bcf22a948fba8e0aa9e2f56d08ff1ac70e954"
+    },
+    {
+      "path": "06-通用视觉风格克隆系统/styles/illustration/FGKL-STYLE-001/tests.md",
+      "mode": "100644",
+      "sha": "39d34033ab23cf3e3121bf2cdb144ff891038ce7"
+    }
+  ],
+  "case_directories": [
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-04-全球变暖的原因、影响与应对",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-14-综合统计图表仪表盘",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-18-咖啡知识图鉴",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-21-当代茶文化与发展",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-22-吸管与海洋环境",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-23-鲸鱼保护信息图",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-25-越红酒知识与制作",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-32-肥皂洗手的力量",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-44-The-hunters-and-the-hunted-捕鲸者与鲸",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-49-全球气候变暖-Global-warming",
+    "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-51-Is-it-time-to-pull-the-plug-是否该拔掉插头",
+    "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-47-The-Hobbit-by-the-numbers-霍比特人数字图鉴",
+    "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-52-冠心病相关药材图鉴",
+    "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-57-你坐对了吗-久坐与坐姿健康",
+    "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-01-自行车演化史",
+    "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-02-传播方式演进史",
+    "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-09-香奈儿品牌发展历程",
+    "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-12-香港综合格斗发展根源",
+    "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-40-Royal-Station-Hotel-Forres",
+    "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-41-130-a-os-de-la-dama-de-hierro-埃菲尔铁塔130年",
+    "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-54-Astronomy-of-the-Six-Dynasties-220-581-AD-in-Jinling-六朝金陵天文学",
+    "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-11-纸扎艺术制作技艺",
+    "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-15-中国戏曲动作与角色知识图",
+    "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-26-桃花坞年画制作与文化",
+    "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-33-睡前活动与助眠",
+    "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-53-Fresh-Noodles-拉面知识与制作",
+    "02-信息图形类型案例/05-流程图型-Process/案例/CASE-06-秦始皇陵兵马俑制作流程",
+    "02-信息图形类型案例/05-流程图型-Process/案例/CASE-34-婚礼大小事",
+    "02-信息图形类型案例/05-流程图型-Process/案例/CASE-42-Cracking-the-enigma-兵马俑制作与复原过程",
+    "02-信息图形类型案例/05-流程图型-Process/案例/CASE-46-Platform-360-协作平台工作流程",
+    "02-信息图形类型案例/05-流程图型-Process/案例/CASE-56-Future-Food-2040-未来植物肉生产",
+    "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-13-交通枢纽空间案例比较",
+    "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-16-泰米尔纳德邦女性社会状况",
+    "02-信息图形类型案例/07-地标型-Location/案例/CASE-05-一带一路信息可视化",
+    "02-信息图形类型案例/07-地标型-Location/案例/CASE-08-中国传统民居地域类型",
+    "02-信息图形类型案例/07-地标型-Location/案例/CASE-19-象牙贸易与偷猎",
+    "02-信息图形类型案例/07-地标型-Location/案例/CASE-20-印度巨型雕像",
+    "02-信息图形类型案例/07-地标型-Location/案例/CASE-24-墨西哥美洲豹保护",
+    "02-信息图形类型案例/07-地标型-Location/案例/CASE-39-POWER-CENTERS-OF-THE-FORTUNE-500",
+    "02-信息图形类型案例/07-地标型-Location/案例/CASE-58-Environmental-Collaboration-Office-密尔沃基环保协作办公室",
+    "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-07-图坦卡蒙陵墓发现与文物",
+    "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-59-PPT-S29-I1",
+    "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-60-PPT-S29-I2",
+    "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-61-PPT-S06-I1",
+    "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-62-PPT-S07-I0",
+    "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-63-PPT-S31-I1",
+    "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-64-PPT-S31-I2",
+    "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-65-PPT-S23-I1",
+    "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-66-PPT-S32-I2",
+    "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-10-老虎解剖、种群与保护信息",
+    "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-27-睡眠结构与睡眠障碍",
+    "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-30-冬季登山安全装备",
+    "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-35-大教堂建筑结构",
+    "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-43-泰国寺庙建筑结构与历史",
+    "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-低头看手机的身体影响",
+    "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-50-妙方止咳-Prescription-of-relieving-cough",
+    "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-55-Personalized-Medicine-个性化医疗",
+    "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-67-PPT-S34-I1",
+    "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-68-PPT-S34-I2",
+    "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-69-PPT-S35-I0",
+    "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-70-PPT-S35-I1",
+    "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-03-生命历史与地质年代",
+    "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-28-红菊苣生产与供应链",
+    "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-36-北京中轴线历史演变",
+    "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-45-金庸武侠作品与人物信息图",
+    "02-信息图形类型案例/16-三维型-3D/案例/CASE-17-现代肉鸡产业链三维信息图",
+    "02-信息图形类型案例/16-三维型-3D/案例/CASE-29-疫情期间健身图鉴",
+    "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-71-MARKETING-人物轮廓词云",
+    "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-72-INNOVATION-关键词权重词云"
+  ]
+}
