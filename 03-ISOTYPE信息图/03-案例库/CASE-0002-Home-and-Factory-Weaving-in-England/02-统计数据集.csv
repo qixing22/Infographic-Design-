@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0002,图面统计对象,1820–1880（图示年份）,,图面单位待按原图核验,见图例说明,未逐个核验,不推测或补造,https://isi-web.org/sites/default/files/import/files-2011/951024.pdf
