@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0009,Infant Mortality and National Wealth（婴儿死亡率与国家财富）,1930,,逐项原始值待核验,见原图图例,未逐个核验,不估算,https://fisherdigitus.library.utoronto.ca/exhibits/show/emerging-patterns--data-visual/vii--isotypes
