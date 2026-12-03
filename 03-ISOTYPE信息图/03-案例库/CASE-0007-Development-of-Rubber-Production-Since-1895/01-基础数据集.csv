@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0007,Development of Rubber Production Since 1895（1895年以来橡胶生产发展）,1895–1919,,逐项原始值待核验,每个轮胎图符代表2.5万吨,未逐个核验,不估算,https://isotyperevisited.org/2009/09/gesellschaft-und-wirtschaft.php
