@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0006,Numbers of Motor Vehicles in the World（世界机动车数量）,1914–1928,,逐项原始值待核验,每个汽车图符代表250万辆机动车,未逐个核验,不估算,https://isotyperevisited.org/2009/09/gesellschaft-und-wirtschaft.php
