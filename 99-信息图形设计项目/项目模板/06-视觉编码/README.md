@@ -13,3 +13,5 @@
 - [01-视觉编码矩阵](01-%E8%A7%86%E8%A7%89%E7%BC%96%E7%A0%81%E7%9F%A9%E9%98%B5/README.md)
 - [02-图形符号与统计图形](02-%E5%9B%BE%E5%BD%A2%E7%AC%A6%E5%8F%B7%E4%B8%8E%E7%BB%9F%E8%AE%A1%E5%9B%BE%E5%BD%A2/README.md)
 - [03-视觉风格与设计实验](03-%E8%A7%86%E8%A7%89%E9%A3%8E%E6%A0%BC%E4%B8%8E%E8%AE%BE%E8%AE%A1%E5%AE%9E%E9%AA%8C/README.md)
+
+[视觉编码与设计系统](../../../08-视觉编码与设计系统/README.md)

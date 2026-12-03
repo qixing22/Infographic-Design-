@@ -18,3 +18,7 @@ ISOTYPE（International System of Typographic Picture Education）是一种基�
 - [02-图符语言与视觉编码](02-%E5%9B%BE%E7%AC%A6%E8%AF%AD%E8%A8%80%E4%B8%8E%E8%A7%86%E8%A7%89%E7%BC%96%E7%A0%81/README.md)
 - [03-案例研究](03-%E6%A1%88%E4%BE%8B%E7%A0%94%E7%A9%B6/README.md)
 - [04-设计实践](04-%E8%AE%BE%E8%AE%A1%E5%AE%9E%E8%B7%B5/README.md)
+
+## 入库与核验
+
+案例分析记录数据单位、每枚图符代表的数量、分组和不足一枚的处理口径。各组保持图符大小和起点可比，并用实际数字校对重复次数。仅配装饰图标时记为一般图形符号。复用 [02 案例](../02-信息图形类型案例/README.md) 时链接其原图与数据，再将可验证的单位图符经验记录在 [案例研究](03-案例研究/README.md)。
