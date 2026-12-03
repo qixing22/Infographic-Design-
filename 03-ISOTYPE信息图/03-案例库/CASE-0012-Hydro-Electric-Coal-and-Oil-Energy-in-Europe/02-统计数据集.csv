@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0012,Hydro-electric, Coal and Oil Energy in Europe（欧洲水电、煤炭与石油能源）,1929年以前的近期平均值,,逐项数值待原图核验,千瓦时/年,每个图符代表每年100亿千瓦时,未逐个核验,不估算,https://isotyperevisited.org/2012/08/society-and-economy.php
