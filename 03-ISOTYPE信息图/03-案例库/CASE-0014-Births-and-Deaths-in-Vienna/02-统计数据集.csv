@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0014,Geburten und Sterbefälle in Wien（维也纳出生与死亡统计）,1912–1927,,逐期数据待高清图核验,见来源图例,未逐个核验,不估算,https://www.theicod.org/storage/app/media/resources/Publications/Icographic/ICO_Publications_Icographic_10_full.pdf
