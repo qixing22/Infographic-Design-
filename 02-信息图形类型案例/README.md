@@ -9,7 +9,7 @@
 | 表现标签 | 案例数 | 标签说明 | 图文表索引 |
 | --- | --- | --- | --- |
 | 01-混合型信息图形（Mixed Charts） | 11 | [说明](01-%E6%B7%B7%E5%90%88%E5%9E%8B-Mixed-Charts/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | [查看案例](01-%E6%B7%B7%E5%90%88%E5%9E%8B-Mixed-Charts/%E6%A1%88%E4%BE%8B/README.md) |
-| 02-文本列表型信息图形 | 3 | [说明](02-%E6%96%87%E6%9C%AC%E5%88%97%E8%A1%A8%E5%9E%8B-Informational-List/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | [查看案例](02-%E6%96%87%E5%AD%97%E5%9E%8B%E5%88%97%E8%A1%A8%E5%9E%8B-Informational-List/%E6%A1%88%E4%BE%8B/README.md) |
+| 02-文本列表型信息图形 | 3 | [说明](02-%E6%96%87%E5%AD%97%E5%9E%8B%E5%88%97%E8%A1%A8%E5%9E%8B-Informational-List/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | [查看案例](02-%E6%96%87%E5%AD%97%E5%9E%8B%E5%88%97%E8%A1%A8%E5%9E%8B-Informational-List/%E6%A1%88%E4%BE%8B/README.md) |
 | 03-时间轴型信息图形 | 7 | [说明](03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B-Timeline/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | [查看案例](03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B-Timeline/%E6%A1%88%E4%BE%8B/README.md) |
 | 04-示意图型-How-to | 5 | [说明](04-%E7%A4%BA%E6%84%8F%E5%9B%BE%E5%9E%8B-How-to/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | [查看案例](04-%E7%A4%BA%E6%84%8F%E5%9B%BE%E5%9E%8B-How-to/%E6%A1%88%E4%BE%8B/README.md) |
 | 05-流程图型-Process | 5 | [说明](05-%E6%B5%81%E7%A8%8B%E5%9B%BE%E5%9E%8B-Process/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | [查看案例](05-%E6%B5%81%E7%A8%8B%E5%9B%BE%E5%9E%8B-Process/%E6%A1%88%E4%BE%8B/README.md) |
@@ -26,7 +26,7 @@
 | 16-三维型-3D | 2 | [说明](16-%E4%B8%89%E7%BB%B4%E5%9E%8B-3D/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | [查看案例](16-%E4%B8%89%E7%BB%B4%E5%9E%8B-3D/%E6%A1%88%E4%BE%8B/README.md) |
 | 17-词云信息图-Word-Cloud | 2 | [说明](17-%E8%AF%8D%E4%BA%91%E4%BF%A1%E6%81%AF%E5%9B%BE-Word-Cloud/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | [查看案例](17-%E8%AF%8D%E4%BA%91%E4%BF%A1%E6%81%AF%E5%9B%BE-Word-Cloud/%E6%A1%88%E4%BE%8B/README.md) |
 
-新案例按 [录入与知识回写规范](案例录入与知识回写规范.md) 保留证据、原子数据与图文表入口。设计线框和成图可使用 [07 轮盘评分表](../07-信息轮盘测定/01-信息轮盘通用评分表.md)。
+新案例按 [录入与知识回写规范](案例录入与知识回写规范.md) 保留证据、原子数据与图文表入口。设计线框和成图可使用 [07 轮盘评分表](../07-信息轮盘测定/01-信息轮盘测定表与诊断模板.md)。
 
 
 ## 对齐参考库的规范入口
