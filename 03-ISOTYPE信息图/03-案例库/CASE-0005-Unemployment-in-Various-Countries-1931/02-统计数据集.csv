@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0005,图面分组,1931,,原始数值待核验,见图例,未逐个核验,不估算,https://isotyperevisited.org/Isotype_representing_social_facts_pictorially.pdf
