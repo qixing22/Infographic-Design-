@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0011,Development of the Railways（铁路发展）,1930年《社会与经济》图表,,逐项数值待原图核验,公里铁路,每个图形分段代表50000公里,未逐个核验,不估算,https://isotyperevisited.org/2012/08/society-and-economy.php
