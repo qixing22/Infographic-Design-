@@ -101,3 +101,11 @@
 ## 补充来源与适用范围
 
 依据[参考仓库对应文档](https://github.com/fengbaifan/Infographic-Style-Repository/blob/013bf1dfa7b057f674afe559116db695df2c7d24/05-Gestalt%E8%A7%86%E8%A7%89%E7%BB%84%E7%BB%87%E5%8E%9F%E5%88%99/01-%E8%A7%84%E5%88%99%E5%BA%93/G01-%E6%8E%A5%E8%BF%91%E5%BE%8B-Proximity.md)（提交 `013bf1d`，对照日期 2026-12-03）整理适配。参考库案例仅为外部方法示例，不计入本库案例数量；课件及 XMind 页码为参考库的来源标注，本次未独立核验原课件。五大类判断采用本库已确认的定义，基础数据仍须提供 Excel，一格一值。
+
+
+## 已确认的 Pinterest 信息图案例（2026-12-03）
+
+以下为辅助原则交叉引用，不重复计算独立案例数。
+
+- [CASE-73 德国工业就业规模变化](../../02-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E7%B1%BB%E5%9E%8B%E6%A1%88%E4%BE%8B/15-%E7%BC%96%E5%B9%B4%E7%BC%96%E7%9B%AE%E5%A4%8D%E5%90%88%E5%9E%8B-Hybrid/%E6%A1%88%E4%BE%8B/CASE-73-German-Industrial-Employment-1882-1925/07-Gestalt%E5%88%86%E6%9E%90.md)
+- [CASE-74 1945年英国食品需求](../../02-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E7%B1%BB%E5%9E%8B%E6%A1%88%E4%BE%8B/06-%E6%AF%94%E8%BE%83%E5%9E%8B-Comparison/%E6%A1%88%E4%BE%8B/CASE-74-UK-Food-Requirements-1945/07-Gestalt%E5%88%86%E6%9E%90.md)

@@ -31,3 +31,8 @@
 - [CASE-44-The-hunters-and-the-hunted-捕鲸者与鲸](CASE-44-The-hunters-and-the-hunted-%E6%8D%95%E9%B2%B8%E8%80%85%E4%B8%8E%E9%B2%B8/README.md)
 - [CASE-49-全球气候变暖-Global-warming](CASE-49-%E5%85%A8%E7%90%83%E6%B0%94%E5%80%99%E5%8F%98%E6%9A%96-Global-warming/README.md)
 - [CASE-51-Is-it-time-to-pull-the-plug-是否该拔掉插头](CASE-51-Is-it-time-to-pull-the-plug-%E6%98%AF%E5%90%A6%E8%AF%A5%E6%8B%94%E6%8E%89%E6%8F%92%E5%A4%B4/README.md)
+
+
+## 已确认的 Pinterest 信息图案例（2026-12-03）
+
+- CASE-75 人口密度与迁移图组：[图](CASE-75-Population-Density-and-Migration/Population-Density-and-Migration.jpg) · [文](CASE-75-Population-Density-and-Migration/%E5%88%86%E6%9E%90.md) · [表](CASE-75-Population-Density-and-Migration/02-%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE%E9%9B%86.xlsx)

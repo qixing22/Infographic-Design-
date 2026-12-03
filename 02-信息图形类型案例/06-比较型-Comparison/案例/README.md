@@ -13,3 +13,8 @@
 
 - [CASE-13-交通枢纽空间案例比较](CASE-13-%E4%BA%A4%E9%80%9A%E6%9E%A2%E7%BA%BD%E7%A9%BA%E9%97%B4%E6%A1%88%E4%BE%8B%E6%AF%94%E8%BE%83/README.md)
 - [CASE-16-泰米尔纳德邦女性社会状况](CASE-16-%E6%B3%B0%E7%B1%B3%E5%B0%94%E7%BA%B3%E5%BE%B7%E9%82%A6%E5%A5%B3%E6%80%A7%E7%A4%BE%E4%BC%9A%E7%8A%B6%E5%86%B5/README.md)
+
+
+## 已确认的 Pinterest 信息图案例（2026-12-03）
+
+- CASE-74 1945年英国食品需求：[图](CASE-74-UK-Food-Requirements-1945/UK-Food-Requirements-1945.jpg) · [文](CASE-74-UK-Food-Requirements-1945/%E5%88%86%E6%9E%90.md) · [表](CASE-74-UK-Food-Requirements-1945/02-%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE%E9%9B%86.xlsx)

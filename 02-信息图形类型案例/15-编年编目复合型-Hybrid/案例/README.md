@@ -17,3 +17,8 @@
 - [CASE-28-红菊苣生产与供应链](CASE-28-%E7%BA%A2%E8%8F%8A%E8%8B%A3%E7%94%9F%E4%BA%A7%E4%B8%8E%E4%BE%9B%E5%BA%94%E9%93%BE/README.md)
 - [CASE-36-北京中轴线历史演变](CASE-36-%E5%8C%97%E4%BA%AC%E4%B8%AD%E8%BD%B4%E7%BA%BF%E5%8E%86%E5%8F%B2%E6%BC%94%E5%8F%98/README.md)
 - [CASE-45-金庸武侠作品与人物信息图](CASE-45-%E9%87%91%E5%BA%B8%E6%AD%A6%E4%BE%A0%E4%BD%9C%E5%93%81%E4%B8%8E%E4%BA%BA%E7%89%A9%E4%BF%A1%E6%81%AF%E5%9B%BE/README.md)
+
+
+## 已确认的 Pinterest 信息图案例（2026-12-03）
+
+- CASE-73 德国工业就业规模变化：[图](CASE-73-German-Industrial-Employment-1882-1925/German-Industrial-Employment-1882-1925.jpg) · [文](CASE-73-German-Industrial-Employment-1882-1925/%E5%88%86%E6%9E%90.md) · [表](CASE-73-German-Industrial-Employment-1882-1925/02-%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE%E9%9B%86.xlsx)
