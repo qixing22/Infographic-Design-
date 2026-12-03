@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0003,图面统计对象,1930,,图面单位待按原图核验,见图例说明,未逐个核验,不推测或补造,https://www.cbs.nl/nl-nl/onze-diensten/overzicht-publicaties/het-licht-van-de-statistiek/1960-1980/grafieken-worden-kunst
