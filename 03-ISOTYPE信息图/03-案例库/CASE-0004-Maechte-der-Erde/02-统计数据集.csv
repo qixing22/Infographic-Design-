@@ -1,0 +1,2 @@
+record_id,category,period,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule,source_url
+ISO-CASE-0004,图面分组,1929,,原始数值待核验,见图例,未逐个核验,不估算,https://www.mumok.at/en/online-collection/detail/die-bunte-welt-mengenbilder-fuer-die-jugend-wien-1929-2060
