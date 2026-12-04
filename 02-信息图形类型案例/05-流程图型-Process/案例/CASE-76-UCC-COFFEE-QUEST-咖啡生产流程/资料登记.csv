@@ -1,0 +1,15 @@
+field,value,evidence_status
+case_id,CASE-76,confirmed
+title,COFFEE QUEST,confirmed
+subtitle,コーヒーが届くまで,confirmed
+publisher,UCC,official_source
+co_publisher,NewsPicks for Kids,official_source
+publication_year,2023,official_page
+source_pdf_page_start,4,official_pdf
+source_pdf_page_end,5,official_pdf
+primary_logic,层级型,repository_definition
+primary_tag,05-流程图型-Process,repository_definition
+gestalt_primary,G03-良好连续律,visual_analysis
+gestalt_secondary,G01-接近律,visual_analysis
+original_image_local,not_archived,pending
+stage_level_excel,not_transcribed,pending

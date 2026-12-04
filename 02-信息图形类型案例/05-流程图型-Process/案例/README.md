@@ -19,3 +19,12 @@
 - [CASE-42-Cracking-the-enigma-兵马俑制作与复原过程](CASE-42-Cracking-the-enigma-%E5%85%B5%E9%A9%AC%E4%BF%91%E5%88%B6%E4%BD%9C%E4%B8%8E%E5%A4%8D%E5%8E%9F%E8%BF%87%E7%A8%8B/README.md)
 - [CASE-46-Platform-360-协作平台工作流程](CASE-46-Platform-360-%E5%8D%8F%E4%BD%9C%E5%B9%B3%E5%8F%B0%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B/README.md)
 - [CASE-56-Future-Food-2040-未来植物肉生产](CASE-56-Future-Food-2040-%E6%9C%AA%E6%9D%A5%E6%A4%8D%E7%89%A9%E8%82%89%E7%94%9F%E4%BA%A7/README.md)
+
+
+## 待完整归档候选（不计入正式案例数）
+
+| 审核编号 | 案例 | 五大逻辑 | Gestalt |
+|---|---|---|---|
+| CASE-76 | [UCC COFFEE QUEST｜咖啡从种植到饮用](CASE-76-UCC-COFFEE-QUEST-%E5%92%96%E5%95%A1%E7%94%9F%E4%BA%A7%E6%B5%81%E7%A8%8B/%E5%88%86%E6%9E%90.md) | 层级型 | G03 良好连续律 |
+
+本候选已确认是流程图型信息图；官方原图当前以链接引用，本地原图及步骤级Excel尚未完成，因此不计入上方5个正式案例。
