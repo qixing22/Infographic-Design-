@@ -99,3 +99,11 @@
 ## 补充来源与适用范围
 
 依据[参考仓库对应文档](https://github.com/fengbaifan/Infographic-Style-Repository/blob/013bf1dfa7b057f674afe559116db695df2c7d24/05-Gestalt%E8%A7%86%E8%A7%89%E7%BB%84%E7%BB%87%E5%8E%9F%E5%88%99/01-%E8%A7%84%E5%88%99%E5%BA%93/G07-%E5%90%8C%E6%AD%A5%E5%BE%8B-Synchrony.md)（提交 `013bf1d`，对照日期 2026-12-03）整理适配。参考库案例仅为外部方法示例，不计入本库案例数量；课件及 XMind 页码为参考库的来源标注，本次未独立核验原课件。五大类判断采用本库已确认的定义，基础数据仍须提供 Excel，一格一值。
+
+
+## 2026-12-04 用户确认保留的待完整归档案例
+
+- [G07-A Fireflies 萤火虫同步发光](../02-案例库/已选案例待完整归档/G07-A/案例分析与来源.md)：动态原作已核验；作者声明公有领域；非静态图片。
+- [G07-B The geometry of interpersonal synchrony in human dance](../02-案例库/已选案例待完整归档/G07-B/案例分析与来源.md)：已找到同主题科研图；原候选图号待比对；非动态知觉实验。
+
+上述记录尚不计正式完整案例数量。
