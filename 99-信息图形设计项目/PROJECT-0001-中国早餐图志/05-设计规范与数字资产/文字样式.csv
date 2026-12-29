@@ -1,0 +1,195 @@
+﻿页,图层,文本,锚点横坐标,基线纵坐标,字级,字重,字距,锚点,颜色,字族首选
+1,masthead,中国早餐图志,144,78,32,700,3,start,#212E2D,Noto Serif CJK SC
+1,masthead,CHINA  /  BREAKFAST ATLAS,397,77,18,700,2.5,start,#50615D,Inter
+1,masthead,收入与价格,1215,77,24,700,0,end,#212E2D,Inter
+1,masthead,01 / 03,1368,77,25,700,0,end,#50615D,Inter
+1,masthead,一顿早餐，花多少钱？,68,227,85,700,1.5,start,#212E2D,Noto Serif CJK SC
+1,masthead,原图所列五组中，南部早餐的客单价跨度最大，从 10 元到 35 元。,74,300,34,400,0,start,#212E2D,Inter
+1,axes,分组,151,414,32,700,0,middle,#212E2D,Inter
+1,axes,人均可支配收入,262,410,31,700,0,start,#212E2D,Inter
+1,axes,万元 / 年,512,410,24,500,0,start,#50615D,Inter
+1,axes,早餐客单价,790,410,31,700,0,start,#212E2D,Inter
+1,axes,元 / 单,1060,410,24,500,0,end,#50615D,Inter
+1,axes,品项报价,1117,410,31,700,0,start,#212E2D,Inter
+1,axes,元,1368,410,24,500,0,end,#50615D,Inter
+1,axes,按收入降序,151,467,23,400,0,middle,#50615D,Inter
+1,axes,2025 年代表省市均值,262,466,24,400,0,start,#50615D,Inter
+1,axes,最低至最高,874,466,23,400,0,start,#50615D,Inter
+1,axes,按原图标价列示,1117,466,23,400,0,start,#50615D,Inter
+1,axes,0,262,521,23,500,0,middle,#50615D,Inter
+1,axes,1,312.2857142857143,521,23,500,0,middle,#50615D,Inter
+1,axes,2,362.57142857142856,521,23,500,0,middle,#50615D,Inter
+1,axes,3,412.8571428571429,521,23,500,0,middle,#50615D,Inter
+1,axes,4,463.1428571428571,521,23,500,0,middle,#50615D,Inter
+1,axes,5,513.4285714285714,521,23,500,0,middle,#50615D,Inter
+1,axes,6,563.7142857142858,521,23,500,0,middle,#50615D,Inter
+1,axes,7,614,521,23,500,0,middle,#50615D,Inter
+1,axes,0,790,521,23,500,0,middle,#50615D,Inter
+1,axes,10,857.5,521,23,500,0,middle,#50615D,Inter
+1,axes,20,925,521,23,500,0,middle,#50615D,Inter
+1,axes,30,992.5,521,23,500,0,middle,#50615D,Inter
+1,axes,40,1060,521,23,500,0,middle,#50615D,Inter
+1,region-1,东部,151,707.5,31,700,0,middle,#212E2D,Inter
+1,region-1,6.76,737,651.5,34,700,0,end,#24645D,Inter
+1,region-1,12–25,914.875,626.5,31,700,0,middle,#AD3B23,Inter
+1,region-1,小笼包,1117,601.5,25,500,0,start,#212E2D,Inter
+1,region-1,12–25,1368,601.5,24,500,0,end,#212E2D,Inter
+1,region-1,生煎包,1117,648.5,25,500,0,start,#212E2D,Inter
+1,region-1,8–14,1368,648.5,24,500,0,end,#212E2D,Inter
+1,region-1,葱油饼,1117,695.5,25,500,0,start,#212E2D,Inter
+1,region-1,4–8,1368,695.5,24,500,0,end,#212E2D,Inter
+1,region-2,北部,151,900.5,31,700,0,middle,#212E2D,Inter
+1,region-2,5.00,737,844.5,34,700,0,end,#24645D,Inter
+1,region-2,6.5–12,852.4375,819.5,31,700,0,middle,#AD3B23,Inter
+1,region-2,煎饼果子,1117,794.5,25,500,0,start,#212E2D,Inter
+1,region-2,6–9,1368,794.5,24,500,0,end,#212E2D,Inter
+1,region-2,豆浆油条,1117,841.5,25,500,0,start,#212E2D,Inter
+1,region-2,3.5–6,1368,841.5,24,500,0,end,#212E2D,Inter
+1,region-2,肉包,1117,888.5,25,500,0,start,#212E2D,Inter
+1,region-2,2.5/个,1368,888.5,24,500,0,end,#212E2D,Inter
+1,region-3,南部,151,1093.5,31,700,0,middle,#212E2D,Inter
+1,region-3,4.09,737,1037.5,34,700,0,end,#24645D,Inter
+1,region-3,10–35,941.875,1012.5,31,700,0,middle,#AD3B23,Inter
+1,region-3,广式早茶,1117,987.5,25,500,0,start,#212E2D,Inter
+1,region-3,25–45+,1368,987.5,24,500,0,end,#212E2D,Inter
+1,region-3,肠粉,1117,1034.5,25,500,0,start,#212E2D,Inter
+1,region-3,6.5–12,1368,1034.5,24,500,0,end,#212E2D,Inter
+1,region-3,桂林米粉,1117,1081.5,25,500,0,start,#212E2D,Inter
+1,region-3,7–12,1368,1081.5,24,500,0,end,#212E2D,Inter
+1,region-4,中部,151,1286.5,31,700,0,middle,#212E2D,Inter
+1,region-4,3.70,737,1230.5,34,700,0,end,#24645D,Inter
+1,region-4,7–14,860.875,1205.5,31,700,0,middle,#AD3B23,Inter
+1,region-4,热干面,1117,1180.5,25,500,0,start,#212E2D,Inter
+1,region-4,5–7,1368,1180.5,24,500,0,end,#212E2D,Inter
+1,region-4,胡辣汤,1117,1227.5,25,500,0,start,#212E2D,Inter
+1,region-4,6–10,1368,1227.5,24,500,0,end,#212E2D,Inter
+1,region-4,三鲜豆皮,1117,1274.5,25,500,0,start,#212E2D,Inter
+1,region-4,8,1368,1274.5,24,500,0,end,#212E2D,Inter
+1,region-5,西部,151,1479.5,31,700,0,middle,#212E2D,Inter
+1,region-5,3.38,737,1423.5,34,700,0,end,#24645D,Inter
+1,region-5,8.5–18,879.4375,1398.5,31,700,0,middle,#AD3B23,Inter
+1,region-5,兰州牛肉面,1117,1373.5,25,500,0,start,#212E2D,Inter
+1,region-5,8–12,1368,1373.5,24,500,0,end,#212E2D,Inter
+1,region-5,肉夹馍,1117,1420.5,25,500,0,start,#212E2D,Inter
+1,region-5,7–11,1368,1420.5,24,500,0,end,#212E2D,Inter
+1,region-5,羊肉泡馍,1117,1467.5,25,500,0,start,#212E2D,Inter
+1,region-5,22–38,1368,1467.5,24,500,0,end,#212E2D,Inter
+1,annotations,全国人均 4.34 万元 / 年,480.1243428571429,1568,25,700,0,middle,#50615D,Inter
+1,annotations,客单价按整单计算，单项报价另列。,790,1568,25,500,0,start,#50615D,Inter
+1,annotations,东部所列收入是西部的 2 倍，两组早餐客单价在 12 至 18 元之间重叠。,72,1626,28,500,0,start,#212E2D,Inter
+1,notes,分组数据据《东西南北中早餐》原图整理。代表省市名单、价格样本与调查时间未披露，仅供图内比较。,72,1708,23,400,0,start,#50615D,Inter
+1,notes,全国参照值来自国家统计局《2025 年居民收入和消费支出情况》。广式早茶的“+”表示价格可超过 45 元。,72,1755,22,400,0,start,#50615D,Inter
+1,notes,制图  /  ChatGPT,1368,1755,20,500,0,end,#50615D,Inter
+2,masthead,中国早餐图志,144,78,32,700,3,start,#212E2D,Noto Serif CJK SC
+2,masthead,CHINA  /  BREAKFAST ATLAS,397,77,18,700,2.5,start,#50615D,Inter
+2,masthead,河南风味,1215,77,24,700,0,end,#212E2D,Inter
+2,masthead,02 / 03,1368,77,25,700,0,end,#50615D,Inter
+2,masthead,河南早餐的三种风味,68,227,85,700,1.5,start,#212E2D,Noto Serif CJK SC
+2,masthead,按原图分组，18 个地点中有 8 个归入汤食与胡辣汤核心区。,74,300,34,400,0,start,#212E2D,Inter
+2,henan-key,每格代表 1 个地点,121,418,27,700,0,start,#212E2D,Inter
+2,henan-key,占比按地点数计算，涵盖河南省 17 个地级市和济源。,1368,418,26,400,0,end,#50615D,Inter
+2,flavor-1,胡辣汤,221,736,26,700,0,middle,#212E2D,Inter
+2,flavor-1,汤食与胡辣汤核心区,420,544,41,700,0,start,#212E2D,Noto Serif CJK SC
+2,flavor-1,8 个地点,1114,541,28,500,0,end,#50615D,Inter
+2,flavor-1,44.4%,1368,546,63,700,0,end,#AD3B23,Inter
+2,flavor-1,郑州,475.75,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,洛阳,595.25,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,三门峡,714.75,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,济源,834.25,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,许昌,953.75,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,漯河,1073.25,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,平顶山,1192.75,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,周口,1312.25,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,代表早餐,420,720,24,700,0,start,#AD3B23,Inter
+2,flavor-1,逍遥镇胡辣汤、北舞渡胡辣汤、洛阳牛肉汤和羊肉汤,552,720,26,400,0,start,#212E2D,Inter
+2,flavor-2,水煎包,221,1041,26,700,0,middle,#212E2D,Inter
+2,flavor-2,面点与杂粮汤均衡区,420,849,41,700,0,start,#212E2D,Noto Serif CJK SC
+2,flavor-2,7 个地点,1114,846,28,500,0,end,#50615D,Inter
+2,flavor-2,38.9%,1368,851,63,700,0,end,#9B5A12,Inter
+2,flavor-2,开封,475.75,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,商丘,595.25,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,安阳,714.75,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,新乡,834.25,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,鹤壁,953.75,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,濮阳,1073.25,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,焦作,1192.75,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,代表早餐,420,1025,24,700,0,start,#9B5A12,Inter
+2,flavor-2,水煎包、油馍头、吊炉烧饼、油酥烧饼、饸饹面、鹤壁豆沫,552,1025,26,400,0,start,#212E2D,Inter
+2,flavor-3,信阳热干面,221,1346,26,700,0,middle,#212E2D,Inter
+2,flavor-3,稻麦过渡兼食区,420,1154,41,700,0,start,#212E2D,Noto Serif CJK SC
+2,flavor-3,3 个地点,1114,1151,28,500,0,end,#50615D,Inter
+2,flavor-3,16.7%,1368,1156,63,700,0,end,#24645D,Inter
+2,flavor-3,信阳,475.75,1238,28,700,0,middle,#FFFFFF,Inter
+2,flavor-3,南阳,595.25,1238,28,700,0,middle,#FFFFFF,Inter
+2,flavor-3,驻马店,714.75,1238,28,700,0,middle,#FFFFFF,Inter
+2,flavor-3,代表早餐,420,1330,24,700,0,start,#24645D,Inter
+2,flavor-3,信阳热干面、罗山大肠汤、玉米糁粥,552,1330,26,400,0,start,#212E2D,Inter
+2,side-dishes,佐餐小菜,72,1486,41,700,0,start,#212E2D,Noto Serif CJK SC
+2,side-dishes,跨区搭配举例,72,1546,26,400,0,start,#50615D,Inter
+2,side-dishes,辣芥菜丝,450,1610,27,700,0,middle,#212E2D,Inter
+2,side-dishes,西瓜酱豆,702,1610,27,700,0,middle,#212E2D,Inter
+2,side-dishes,腌糖蒜,954,1610,27,700,0,middle,#212E2D,Inter
+2,side-dishes,荆芥拌小菜,1206,1610,27,700,0,middle,#212E2D,Inter
+2,notes,分组及菜品据《河南早餐》原图整理。每个地点只计一次，百分比保留一位小数，不表示消费额或居民偏好。,72,1708,23,400,0,start,#50615D,Inter
+2,notes,风味分组沿用原图，非官方区划。原图提及河南省非遗名录和地方饮食志，未列出逐地归类依据。,72,1755,22,400,0,start,#50615D,Inter
+2,notes,制图  /  ChatGPT,1368,1755,20,500,0,end,#50615D,Inter
+3,masthead,中国早餐图志,144,78,32,700,3,start,#212E2D,Noto Serif CJK SC
+3,masthead,CHINA  /  BREAKFAST ATLAS,397,77,18,700,2.5,start,#50615D,Inter
+3,masthead,品类图鉴,1215,77,24,700,0,end,#212E2D,Inter
+3,masthead,03 / 03,1368,77,25,700,0,end,#50615D,Inter
+3,masthead,五方餐桌，十五样早餐,68,227,85,700,1.5,start,#212E2D,Noto Serif CJK SC
+3,masthead,按食物形态归类，粉面共 5 项，其中 3 项来自南部组。,74,300,34,400,0,start,#212E2D,Inter
+3,category-key,品类计数,72,419,28,700,0,start,#212E2D,Inter
+3,category-key,粉面,359,417,27,700,0,start,#24645D,Inter
+3,category-key,5,435,418,36,700,0,start,#24645D,Inter
+3,category-key,项,467,417,23,400,0,start,#50615D,Inter
+3,category-key,包点,577,417,27,700,0,start,#AD3B23,Inter
+3,category-key,3,653,418,36,700,0,start,#AD3B23,Inter
+3,category-key,项,685,417,23,400,0,start,#50615D,Inter
+3,category-key,饼馍,795,417,27,700,0,start,#9B5A12,Inter
+3,category-key,3,871,418,36,700,0,start,#9B5A12,Inter
+3,category-key,项,903,417,23,400,0,start,#50615D,Inter
+3,category-key,汤食,1013,417,27,700,0,start,#305A7D,Inter
+3,category-key,2,1089,418,36,700,0,start,#305A7D,Inter
+3,category-key,项,1121,417,23,400,0,start,#50615D,Inter
+3,category-key,其他,1231,417,27,700,0,start,#68517A,Inter
+3,category-key,2,1307,418,36,700,0,start,#68517A,Inter
+3,category-key,项,1339,417,23,400,0,start,#50615D,Inter
+3,catalog-3,东部,78,614,53,700,3,start,#212E2D,Noto Serif CJK SC
+3,catalog-3,生煎包,357.5,704,29,700,0,start,#212E2D,Inter
+3,catalog-3,包点,491.5,703,24,500,0,start,#AD3B23,Inter
+3,catalog-3,小笼包,726.5,704,29,700,0,start,#212E2D,Inter
+3,catalog-3,包点,860.5,703,24,500,0,start,#AD3B23,Inter
+3,catalog-3,葱油饼,1095.5,704,29,700,0,start,#212E2D,Inter
+3,catalog-3,饼馍,1229.5,703,24,500,0,start,#9B5A12,Inter
+3,catalog-0,北部,78,878,53,700,3,start,#212E2D,Noto Serif CJK SC
+3,catalog-0,煎饼果子,343,968,29,700,0,start,#212E2D,Inter
+3,catalog-0,饼馍,506,967,24,500,0,start,#9B5A12,Inter
+3,catalog-0,豆浆油条,712,968,29,700,0,start,#212E2D,Inter
+3,catalog-0,其他,875,967,24,500,0,start,#68517A,Inter
+3,catalog-0,肉包,1110,968,29,700,0,start,#212E2D,Inter
+3,catalog-0,包点,1215,967,24,500,0,start,#AD3B23,Inter
+3,catalog-4,南部,78,1142,53,700,3,start,#212E2D,Noto Serif CJK SC
+3,catalog-4,肠粉,372,1232,29,700,0,start,#212E2D,Inter
+3,catalog-4,粉面,477,1231,24,500,0,start,#24645D,Inter
+3,catalog-4,桂林米粉,712,1232,29,700,0,start,#212E2D,Inter
+3,catalog-4,粉面,875,1231,24,500,0,start,#24645D,Inter
+3,catalog-4,海南粉,1095.5,1232,29,700,0,start,#212E2D,Inter
+3,catalog-4,粉面,1229.5,1231,24,500,0,start,#24645D,Inter
+3,catalog-2,中部,78,1406,53,700,3,start,#212E2D,Noto Serif CJK SC
+3,catalog-2,热干面,357.5,1496,29,700,0,start,#212E2D,Inter
+3,catalog-2,粉面,491.5,1495,24,500,0,start,#24645D,Inter
+3,catalog-2,胡辣汤,726.5,1496,29,700,0,start,#212E2D,Inter
+3,catalog-2,汤食,860.5,1495,24,500,0,start,#305A7D,Inter
+3,catalog-2,三鲜豆皮,1081,1496,29,700,0,start,#212E2D,Inter
+3,catalog-2,其他,1244,1495,24,500,0,start,#68517A,Inter
+3,catalog-1,西部,78,1670,53,700,3,start,#212E2D,Noto Serif CJK SC
+3,catalog-1,牛肉面,357.5,1760,29,700,0,start,#212E2D,Inter
+3,catalog-1,粉面,491.5,1759,24,500,0,start,#24645D,Inter
+3,catalog-1,肉夹馍,726.5,1760,29,700,0,start,#212E2D,Inter
+3,catalog-1,饼馍,860.5,1759,24,500,0,start,#9B5A12,Inter
+3,catalog-1,羊肉泡馍,1081,1760,29,700,0,start,#212E2D,Inter
+3,catalog-1,汤食,1244,1759,24,500,0,start,#305A7D,Inter
+3,notes,方位与品名据《东西南北中早餐》原图整理。每组列举 3 项，方位仅供索引，不限定起源或流行范围。,72,1848,23,400,0,start,#50615D,Inter
+3,notes,品类由本图按主要形态归纳。豆浆油条按一套计，与三鲜豆皮同列“其他”。数量仅统计图中列举的早餐。,72,1895,22,400,0,start,#50615D,Inter
+3,notes,制图  /  ChatGPT,1368,1895,20,500,0,end,#50615D,Inter
