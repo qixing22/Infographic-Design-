@@ -1,0 +1,224 @@
+﻿档号,图层,文本,锚点横坐标,基线纵坐标,字级,字重,字距,锚点,颜色,字族首选
+1,masthead,CHINA,64.0,178.0,145.0,400,-3.0,start,#28231e,Bodoni Moda
+1,masthead,早餐价格与收入,718.0,165.0,86.0,700,7.0,start,#28231e,Noto Serif CJK SC
+1,masthead,早,1488.0,121.0,36.0,700,0.0,middle,#f4eddf,Noto Serif CJK SC
+1,masthead,味,1488.0,161.0,36.0,700,0.0,middle,#f4eddf,Noto Serif CJK SC
+1,masthead,THE BREAKFAST ATLAS,72.0,229.0,22.0,700,4.0,start,#a13b26,Inter
+1,masthead,02  /  02,632.0,229.0,22.0,700,1.7,middle,#a13b26,Inter
+1,masthead,按原图所列 2025 年收入排序，对照早餐客单价。,722.0,229.0,28.0,400,1.0,start,#28231e,Noto Serif CJK SC
+1,key,人均可支配收入,176.0,320.0,33.0,700,0.0,start,#28231e,Noto Serif CJK SC
+1,key,底面等大，完整一层为 1 万元 / 年。,177.0,363.0,27.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+1,key,早餐客单价,990.0,320.0,33.0,700,0.0,start,#28231e,Noto Serif CJK SC
+1,key,圆点标出每单价格的上下限。,990.0,363.0,27.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+1,notes-0,01,104.0,469.82,21.16,700,0.0,middle,#fff8e7,Inter
+1,notes-0,东部,148.0,477.0,50.0,700,3.0,start,#28231e,Noto Serif CJK SC
+1,notes-0,EAST,486.0,474.0,24.0,700,3.0,end,#a23822,Inter
+1,notes-0,6.76,80.0,589.0,89.0,700,0.0,start,#a23822,Bodoni Moda
+1,notes-0,万元 / 年,486.0,587.0,30.0,400,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-0,客单价,82.0,650.0,30.0,700,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-0,12–25 元,486.0,650.0,36.0,700,0.0,end,#a23822,Noto Sans CJK SC
+1,notes-0,0,92.0,724.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-0,10,188.0,724.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-0,20,284.0,724.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-0,30,380.0,724.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-0,40,476.0,724.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-0,小笼包,82.0,778.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-0,12–25,486.0,778.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-0,生煎包,82.0,823.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-0,8–14,486.0,823.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-0,葱油饼,82.0,868.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-0,4–8,486.0,868.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-1,02,1135.0,1001.82,21.16,700,0.0,middle,#fff8e7,Inter
+1,notes-1,北部,1179.0,1009.0,50.0,700,3.0,start,#28231e,Noto Serif CJK SC
+1,notes-1,NORTH,1517.0,1006.0,24.0,700,3.0,end,#a74d0d,Inter
+1,notes-1,5.00,1111.0,1121.0,89.0,700,0.0,start,#a74d0d,Bodoni Moda
+1,notes-1,万元 / 年,1517.0,1119.0,30.0,400,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-1,客单价,1113.0,1182.0,30.0,700,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-1,6.5–12 元,1517.0,1182.0,36.0,700,0.0,end,#a74d0d,Noto Sans CJK SC
+1,notes-1,0,1123.0,1256.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-1,10,1219.0,1256.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-1,20,1315.0,1256.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-1,30,1411.0,1256.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-1,40,1507.0,1256.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-1,煎饼果子,1113.0,1310.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-1,6–9,1517.0,1310.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-1,豆浆油条,1113.0,1355.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-1,3.5–6,1517.0,1355.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-1,肉包,1113.0,1400.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-1,2.5 / 个,1517.0,1400.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-2,03,104.0,1619.82,21.16,700,0.0,middle,#fff8e7,Inter
+1,notes-2,南部,148.0,1627.0,50.0,700,3.0,start,#28231e,Noto Serif CJK SC
+1,notes-2,SOUTH,486.0,1624.0,24.0,700,3.0,end,#315f50,Inter
+1,notes-2,4.09,80.0,1739.0,89.0,700,0.0,start,#315f50,Bodoni Moda
+1,notes-2,万元 / 年,486.0,1737.0,30.0,400,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-2,客单价,82.0,1800.0,30.0,700,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-2,10–35 元,486.0,1800.0,36.0,700,0.0,end,#315f50,Noto Sans CJK SC
+1,notes-2,0,92.0,1874.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-2,10,188.0,1874.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-2,20,284.0,1874.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-2,30,380.0,1874.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-2,40,476.0,1874.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-2,广式早茶,82.0,1928.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-2,25–45+,486.0,1928.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-2,肠粉,82.0,1973.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-2,6.5–12,486.0,1973.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-2,桂林米粉,82.0,2018.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-2,7–12,486.0,2018.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-3,04,1135.0,2085.82,21.16,700,0.0,middle,#fff8e7,Inter
+1,notes-3,中部,1179.0,2093.0,50.0,700,3.0,start,#28231e,Noto Serif CJK SC
+1,notes-3,CENTRAL,1517.0,2090.0,24.0,700,3.0,end,#8a5f12,Inter
+1,notes-3,3.70,1111.0,2205.0,89.0,700,0.0,start,#8a5f12,Bodoni Moda
+1,notes-3,万元 / 年,1517.0,2203.0,30.0,400,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-3,客单价,1113.0,2266.0,30.0,700,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-3,7–14 元,1517.0,2266.0,36.0,700,0.0,end,#8a5f12,Noto Sans CJK SC
+1,notes-3,0,1123.0,2340.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-3,10,1219.0,2340.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-3,20,1315.0,2340.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-3,30,1411.0,2340.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-3,40,1507.0,2340.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-3,热干面,1113.0,2394.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-3,5–7,1517.0,2394.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-3,胡辣汤,1113.0,2439.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-3,6–10,1517.0,2439.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-3,三鲜豆皮,1113.0,2484.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-3,8,1517.0,2484.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-4,05,104.0,2541.82,21.16,700,0.0,middle,#fff8e7,Inter
+1,notes-4,西部,148.0,2549.0,50.0,700,3.0,start,#28231e,Noto Serif CJK SC
+1,notes-4,WEST,486.0,2546.0,24.0,700,3.0,end,#76452f,Inter
+1,notes-4,3.38,80.0,2661.0,89.0,700,0.0,start,#76452f,Bodoni Moda
+1,notes-4,万元 / 年,486.0,2659.0,30.0,400,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-4,客单价,82.0,2722.0,30.0,700,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-4,8.5–18 元,486.0,2722.0,36.0,700,0.0,end,#76452f,Noto Sans CJK SC
+1,notes-4,0,92.0,2796.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-4,10,188.0,2796.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-4,20,284.0,2796.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-4,30,380.0,2796.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-4,40,476.0,2796.0,23.0,400,0.0,middle,#5f5344,Inter
+1,notes-4,兰州牛肉面,82.0,2850.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-4,8–12,486.0,2850.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-4,肉夹馍,82.0,2895.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-4,7–11,486.0,2895.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,notes-4,羊肉泡馍,82.0,2940.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+1,notes-4,22–38,486.0,2940.0,30.0,500,0.0,end,#28231e,Noto Sans CJK SC
+1,comparison,2025 年全国人均可支配收入约 4.34 万元，前两组高于此值。,800.0,1521.0,29.0,700,0.0,middle,#28231e,Noto Serif CJK SC
+1,comparison,东部所列收入是西部的 2 倍，两组早餐客单价在 12 至 18 元之间重叠。,800.0,3036.0,36.0,700,0.0,middle,#28231e,Noto Serif CJK SC
+1,comparison,五组收入及价格据《东西南北中早餐》原图。代表省市名单、抽样和报价日期未披露，仅供图内比较。,72.0,3119.0,24.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+1,comparison,全国参照据国家统计局《2025 年居民收入和消费支出情况》。品项单位为元，“+”表示可超出。,72.0,3160.0,24.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+1,画布,qixing22  ·  ChatGPT 辅助制图,1528,3160,22,400,0,end,#5f5344,Noto Sans CJK SC
+2,masthead,中国早餐图志,144,78,32,700,3,start,#212E2D,Noto Serif CJK SC
+2,masthead,CHINA  /  BREAKFAST ATLAS,397,77,18,700,2.5,start,#50615D,Inter
+2,masthead,河南风味,1215,77,24,700,0,end,#212E2D,Inter
+2,masthead,02 / 03,1368,77,25,700,0,end,#50615D,Inter
+2,masthead,河南早餐的三种风味,68,227,85,700,1.5,start,#212E2D,Noto Serif CJK SC
+2,masthead,按原图分组，18 个地点中有 8 个归入汤食与胡辣汤核心区。,74,300,34,400,0,start,#212E2D,Inter
+2,henan-key,每格代表 1 个地点,121,418,27,700,0,start,#212E2D,Inter
+2,henan-key,占比按地点数计算，涵盖河南省 17 个地级市和济源。,1368,418,26,400,0,end,#50615D,Inter
+2,flavor-1,胡辣汤,221,736,26,700,0,middle,#212E2D,Inter
+2,flavor-1,汤食与胡辣汤核心区,420,544,41,700,0,start,#212E2D,Noto Serif CJK SC
+2,flavor-1,8 个地点,1114,541,28,500,0,end,#50615D,Inter
+2,flavor-1,44.4%,1368,546,63,700,0,end,#AD3B23,Inter
+2,flavor-1,郑州,475.75,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,洛阳,595.25,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,三门峡,714.75,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,济源,834.25,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,许昌,953.75,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,漯河,1073.25,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,平顶山,1192.75,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,周口,1312.25,628,28,700,0,middle,#FFFFFF,Inter
+2,flavor-1,代表早餐,420,720,24,700,0,start,#AD3B23,Inter
+2,flavor-1,逍遥镇胡辣汤、北舞渡胡辣汤、洛阳牛肉汤和羊肉汤,552,720,26,400,0,start,#212E2D,Inter
+2,flavor-2,水煎包,221,1041,26,700,0,middle,#212E2D,Inter
+2,flavor-2,面点与杂粮汤均衡区,420,849,41,700,0,start,#212E2D,Noto Serif CJK SC
+2,flavor-2,7 个地点,1114,846,28,500,0,end,#50615D,Inter
+2,flavor-2,38.9%,1368,851,63,700,0,end,#9B5A12,Inter
+2,flavor-2,开封,475.75,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,商丘,595.25,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,安阳,714.75,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,新乡,834.25,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,鹤壁,953.75,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,濮阳,1073.25,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,焦作,1192.75,933,28,700,0,middle,#FFFFFF,Inter
+2,flavor-2,代表早餐,420,1025,24,700,0,start,#9B5A12,Inter
+2,flavor-2,水煎包、油馍头、吊炉烧饼、油酥烧饼、饸饹面、鹤壁豆沫,552,1025,26,400,0,start,#212E2D,Inter
+2,flavor-3,信阳热干面,221,1346,26,700,0,middle,#212E2D,Inter
+2,flavor-3,稻麦过渡兼食区,420,1154,41,700,0,start,#212E2D,Noto Serif CJK SC
+2,flavor-3,3 个地点,1114,1151,28,500,0,end,#50615D,Inter
+2,flavor-3,16.7%,1368,1156,63,700,0,end,#24645D,Inter
+2,flavor-3,信阳,475.75,1238,28,700,0,middle,#FFFFFF,Inter
+2,flavor-3,南阳,595.25,1238,28,700,0,middle,#FFFFFF,Inter
+2,flavor-3,驻马店,714.75,1238,28,700,0,middle,#FFFFFF,Inter
+2,flavor-3,代表早餐,420,1330,24,700,0,start,#24645D,Inter
+2,flavor-3,信阳热干面、罗山大肠汤、玉米糁粥,552,1330,26,400,0,start,#212E2D,Inter
+2,side-dishes,佐餐小菜,72,1486,41,700,0,start,#212E2D,Noto Serif CJK SC
+2,side-dishes,跨区搭配举例,72,1546,26,400,0,start,#50615D,Inter
+2,side-dishes,辣芥菜丝,450,1610,27,700,0,middle,#212E2D,Inter
+2,side-dishes,西瓜酱豆,702,1610,27,700,0,middle,#212E2D,Inter
+2,side-dishes,腌糖蒜,954,1610,27,700,0,middle,#212E2D,Inter
+2,side-dishes,荆芥拌小菜,1206,1610,27,700,0,middle,#212E2D,Inter
+2,notes,分组及菜品据《河南早餐》原图整理。每个地点只计一次，百分比保留一位小数，不表示消费额或居民偏好。,72,1708,23,400,0,start,#50615D,Inter
+2,notes,沿用原图风味分组，非官方区划。原图未给出逐地归类依据。,72,1755,22,400,0,start,#50615D,Inter
+2,notes,qixing22  ·  ChatGPT 辅助制图,1368,1755,20,500,0,end,#50615D,Inter
+3,masthead,CHINA,88.32,245.64,200.1,400,-4.14,start,#28231e,Bodoni Moda
+3,masthead,五方早餐图志,990.84,227.7,118.68,700,9.66,start,#28231e,Noto Serif CJK SC
+3,masthead,早,2053.44,166.98,49.68,700,0.0,middle,#f4eddf,Noto Serif CJK SC
+3,masthead,味,2053.44,222.18,49.68,700,0.0,middle,#f4eddf,Noto Serif CJK SC
+3,masthead,THE BREAKFAST ATLAS,99.36,316.02,30.36,700,5.52,start,#a13b26,Inter
+3,masthead,01  /  02,872.16,316.02,30.36,700,2.346,middle,#a13b26,Inter
+3,masthead,从煎饼果子到海南粉，循着五个方位找十五样早点。,996.36,316.02,38.64,400,1.38,start,#28231e,Noto Serif CJK SC
+3,geography,02,903.0,479.5,23.0,700,0.0,middle,#fff8e7,Inter
+3,geography,北部早餐,943.0,488.0,49.0,700,1.6,start,#28231e,Noto Serif CJK SC
+3,geography,煎饼果子,881.0,547.0,33.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,·,1030.0,546.0,33.0,700,0.0,middle,#5f5344,Noto Sans CJK SC
+3,geography,豆浆油条,1047.0,547.0,33.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,·,1196.0,546.0,33.0,700,0.0,middle,#5f5344,Noto Sans CJK SC
+3,geography,肉包,1213.0,547.0,33.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,05,141.0,667.5,23.0,700,0.0,middle,#fff8e7,Inter
+3,geography,西部早餐,181.0,676.0,49.0,700,1.6,start,#28231e,Noto Serif CJK SC
+3,geography,牛肉面,119.0,734.0,33.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,·,235.0,733.0,33.0,700,0.0,middle,#5f5344,Noto Sans CJK SC
+3,geography,肉夹馍,252.0,734.0,33.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,·,368.0,733.0,33.0,700,0.0,middle,#5f5344,Noto Sans CJK SC
+3,geography,羊肉泡馍,385.0,734.0,33.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,04,947.0,954.48,20.24,700,0.0,middle,#fff8e7,Inter
+3,geography,中部早餐,987.0,964.0,43.0,700,1.6,start,#28231e,Noto Serif CJK SC
+3,geography,热干面,926.0,1014.0,30.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,·,1033.0,1013.0,30.0,700,0.0,middle,#5f5344,Noto Sans CJK SC
+3,geography,胡辣汤,1050.0,1014.0,30.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,·,1157.0,1013.0,30.0,700,0.0,middle,#5f5344,Noto Sans CJK SC
+3,geography,三鲜豆皮,1174.0,1014.0,30.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,01,1840.0,978.5,23.0,700,0.0,middle,#fff8e7,Inter
+3,geography,东部早餐,1880.0,987.0,49.0,700,1.6,start,#28231e,Noto Serif CJK SC
+3,geography,生煎包,1821.0,1047.0,32.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,·,1934.0,1046.0,32.0,700,0.0,middle,#5f5344,Noto Sans CJK SC
+3,geography,小笼包,1951.0,1047.0,32.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,葱油饼,1821.0,1094.0,32.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,03,453.0,1642.5,23.0,700,0.0,middle,#fff8e7,Inter
+3,geography,南部早餐,493.0,1651.0,49.0,700,1.6,start,#28231e,Noto Serif CJK SC
+3,geography,肠粉,431.0,1713.0,33.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,·,514.0,1712.0,33.0,700,0.0,middle,#5f5344,Noto Sans CJK SC
+3,geography,桂林米粉,531.0,1713.0,33.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,geography,·,680.0,1712.0,33.0,700,0.0,middle,#5f5344,Noto Sans CJK SC
+3,geography,海南粉,697.0,1713.0,33.0,500,0.0,start,#28231e,Noto Sans CJK SC
+3,insight,5,120.0,452.0,76.0,400,0.0,start,#a13b26,Bodoni Moda
+3,insight,款粉面,185.0,451.0,37.0,700,0.0,start,#28231e,Noto Serif CJK SC
+3,insight,南部三款，中、西部各一款。,121.0,526.0,30.0,400,0.0,start,#28231e,Noto Sans CJK SC
+3,insight,菜名下的朱线标出粉面。,122.0,572.0,28.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+3,form-index,食形索引,95.0,2013.0,39.0,700,3.0,start,#28231e,Noto Serif CJK SC
+3,form-index,按主要形态归类,97.0,2056.0,24.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+3,form-index,粉面,499.0,2030.0,36.0,700,0.0,start,#a13b26,Noto Serif CJK SC
+3,form-index,5,603.0,2031.0,58.0,400,0.0,start,#a13b26,Bodoni Moda
+3,form-index,款,652.0,2029.0,26.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+3,form-index,包点,847.0,2030.0,36.0,700,0.0,start,#28231e,Noto Serif CJK SC
+3,form-index,3,951.0,2031.0,58.0,400,0.0,start,#28231e,Bodoni Moda
+3,form-index,款,1000.0,2029.0,26.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+3,form-index,饼馍,1195.0,2030.0,36.0,700,0.0,start,#28231e,Noto Serif CJK SC
+3,form-index,3,1299.0,2031.0,58.0,400,0.0,start,#28231e,Bodoni Moda
+3,form-index,款,1348.0,2029.0,26.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+3,form-index,汤食,1543.0,2030.0,36.0,700,0.0,start,#28231e,Noto Serif CJK SC
+3,form-index,2,1647.0,2031.0,58.0,400,0.0,start,#28231e,Bodoni Moda
+3,form-index,款,1696.0,2029.0,26.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+3,form-index,其他,1891.0,2030.0,36.0,700,0.0,start,#28231e,Noto Serif CJK SC
+3,form-index,2,1995.0,2031.0,58.0,400,0.0,start,#28231e,Bodoni Moda
+3,form-index,款,2044.0,2029.0,26.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+3,form-index,据《东西南北中早餐》原图。底图仅示意分组，圆点为引线端点。,94.0,2156.0,26.0,400,0.0,start,#5f5344,Noto Sans CJK SC
+3,form-index,豆浆油条按一套计，与三鲜豆皮同归“其他”。   ｜   qixing22  ·  ChatGPT 辅助制图,2114.0,2156.0,26.0,400,0.0,end,#5f5344,Noto Sans CJK SC
